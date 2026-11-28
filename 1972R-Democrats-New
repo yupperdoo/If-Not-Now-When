@@ -25175,6 +25175,15 @@ e.wallaceScreen = () => {
         bio: "Alabama Governor George Wallace has secured the Democratic nomination following a campaign that underscored the depth of regional and ideological divisions within the party. His strong showing in multiple states reflected sustained support from voters drawn to his emphasis on states’ rights, local control, and resistance to federal overreach in domestic affairs. Wallace’s nomination has reshaped expectations heading into the general election, introducing a candidacy that carries both intense loyalty and equally strong opposition. His rise through the primary process revealed fault lines that had been building for years, and his general election campaign now begins with a party still grappling with how to reconcile those internal differences."
     });
 };
+e.mccarthyScreen = () => {
+    showCandidateScreen({
+        img: "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Eugene_McCarthy.png",
+        name: "Eugene McCarthy",
+        subtitle1: "Minnesota",
+        subtitle2: "Senator",
+        bio: "Minnesota Senator Eugene McCarthy has secured the Democratic nomination after a campaign that transformed the party's opposition to the Vietnam War into a broader challenge against the entire political establishment. First rising to national prominence through his quixotic, high-minded antiwar campaign in 1968, McCarthy built a following among students, intellectuals, and even some independent-minded Republicans who saw him as an alternative to the traditional leadership of both major parties. His nomination reflects the strength of the antiwar movement and the frustration of delegates who believe the party needs a fundamental change in direction. McCarthy enters the general election as an unconventional candidate, admired by his supporters for his conviction and independence but viewed with skepticism and derision both by party regulars who question his ability to build a lasting coalition as well as the traditionally hawkish union vote. His victory marks a dramatic shift in the Democratic Party, one that could either usher in a new era of dominance or destroy it entirely."
+    });
+};
 e.chisholmScreen = () => {
     showCandidateScreen({
         img: "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Shirley_Chisholm.png",
@@ -25182,6 +25191,16 @@ e.chisholmScreen = () => {
         subtitle1: "New York",
         subtitle2: "U.S. Representative",
         bio: "Congresswoman Shirley Chisholm has made history as the Democratic nominee after a campaign that expanded the boundaries of the party’s coalition and energized voters who had often felt outside its center of attention. Her victory drew heavily on grassroots organizing and strong support from urban communities, women’s groups, and younger voters seeking a different kind of political representation. Chisholm’s nomination stands as one of the most significant developments of the primary season, not only for its historic nature but for the way it broadened the scope of the campaign itself. As she moves into the general election, she does so having already reshaped expectations about who can compete at the highest level of national politics, even as she faces a deeply competitive and hostile political environment."
+    });
+};
+e.minkScreen = () => {
+    showCandidateScreen({
+        img: "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Patsy_Mink.png",
+        name: "Patsy Mink",
+        subtitle1: "Hawaii",
+        subtitle2: "U.S. Representative",
+        bio: "Hawaii Representative Patsy Mink has secured the Democratic nomination after a campaign that brought women's equality, civil rights, and educational opportunity to the forefront of the party's agenda. A longtime advocate for equal opportunity and one of the most prominent women in Congress, Mink built a coalition of women's groups and various social reformers who believe the Democratic party should do more to reflect the changing country. Her nomination represents a historic breakthrough, underscoring the growing influence of women in American politics and the persistence of an emerging generation. While some party leaders remain cautious about the scope of her proposed reforms, Mink's pragmatic approach and legislative experience have helped reassure many skeptics. She enters the general election as a trailblazing candidate whose nomination could open new doors in American politics while challenging the party to live up to its greatest promises and biggest dreams."
+
     });
 };
 e.bayhScreen = () => {
@@ -27148,6 +27167,10 @@ campaignTrail_temp.candidate_last_name = 'O’Brien';
 campaignTrail_temp.candidate_image_url = 'https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Larry_OBrien.png';
 }
 
+/* =========================
+   FIRST PATH BLOCK
+========================= */
+
 if (
     (ans === 2029 || ans === 2030 || ans === 2031 || ans === 2032) &&
     (campaignTrail_temp.player_answers.includes(2002) ||
@@ -27186,6 +27209,23 @@ else if (
     ] = tunnel(1609);
 }
 
+else if (
+    (ans === 2029 || ans === 2030 || ans === 2031 || ans === 2032) &&
+    campaignTrail_temp.player_answers.includes(2203)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(1809);
+}
+
+else if (
+    (ans === 2029 || ans === 2030 || ans === 2031 || ans === 2032) &&
+    campaignTrail_temp.player_answers.includes(2204)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(11009);
+}
 
 /* =========================
    SECOND PATH BLOCK
@@ -27229,6 +27269,24 @@ if (
     ] = tunnel(1620);
 }
 
+if (
+    (ans === 2073 || ans === 2074 || ans === 2075 || ans === 2076) &&
+    campaignTrail_temp.player_answers.includes(2203)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(1820);
+}
+
+if (
+    (ans === 2073 || ans === 2074 || ans === 2075 || ans === 2076) &&
+    campaignTrail_temp.player_answers.includes(2204)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(11020);
+}
+
 
 /* =========================
    THIRD PATH BLOCK
@@ -27270,6 +27328,24 @@ if (
     campaignTrail_temp.questions_json[
         campaignTrail_temp.question_number + 1
     ] = tunnel(1621);
+}
+
+if (
+    (ans === 2677 || ans === 2678 || ans === 2679 || ans === 2680) &&
+    campaignTrail_temp.player_answers.includes(2203)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(1821);
+}
+
+if (
+    (ans === 2677 || ans === 2678 || ans === 2679 || ans === 2680) &&
+    campaignTrail_temp.player_answers.includes(2204)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(11021);
 }
 
 
@@ -28307,6 +28383,48 @@ if (ans === 2900) {
         campaignTrail_temp.question_number + 1
     ] = tunnel(12826);
 }
+// Mink
+if (ans === 20097) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12226);
+}
+if (ans === 20098) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12426);
+}
+if (ans === 20099) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12626);
+}
+if (ans === 20100) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12826);
+}
+// McCarthy
+if (ans === 20297) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12226);
+}
+if (ans === 20298) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12426);
+}
+if (ans === 20299) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12626);
+}
+if (ans === 20300) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12826);
+}
 
 /* =========================
 THIRD CONVENTION QUESTION
@@ -28512,11 +28630,49 @@ if (ans === 22301) {
 
     return false;
 }
-if (ans === 22901) {
+if (ans === 22901 || ans === 23701) {
     campaignTrail_temp.candidate_json[2]["fields"].first_name = "John";
     campaignTrail_temp.candidate_json[2]["fields"].last_name = "Schmitz";
     campaignTrail_temp.candidate_json[3]["fields"].first_name = "Benjamin";
     campaignTrail_temp.candidate_json[3]["fields"].last_name = "Spock/Hospers/Others";
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(11627);
+
+    console.log("HUMPHREY TRIGGER HIT:", ans);
+    console.log("QUESTION:", campaignTrail_temp.question_number);
+    console.log("SCREEN FUNC:", e.humphreyScreen);
+
+    campaignTrail_temp.input_locked = true;
+
+    if (!campaignTrail_temp.candidate_json?.[0]) {
+        console.error("candidate_json missing");
+        return false;
+    }
+
+    campaignTrail_temp.candidate_json[1]["fields"].first_name = "Hubert";
+    campaignTrail_temp.candidate_json[1]["fields"].last_name = "Humphrey";
+    campaignTrail_temp.candidate_last_name = "Humphrey";
+
+    campaignTrail_temp.candidate_image_url = "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Hubert_Humphrey.png";
+    campaignTrail_temp.running_mate_last_name = "for President";
+    campaignTrail_temp.running_mate_image_url = "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Larry_OBrien.png";
+
+    setTimeout(() => {
+        if (typeof e.humphreyScreen === "function") {
+            e.humphreyScreen();
+        } else {
+            console.error("humphreyScreen missing");
+        }
+    }, 1);
+
+    return false;
+}
+if (ans === 23901 || ans === 24501) {
+    campaignTrail_temp.candidate_json[2]["fields"].first_name = "John";
+    campaignTrail_temp.candidate_json[2]["fields"].last_name = "Schmitz";
+    campaignTrail_temp.candidate_json[3]["fields"].first_name = "Ralph";
+    campaignTrail_temp.candidate_json[3]["fields"].last_name = "Nader/Others";
     campaignTrail_temp.questions_json[
         campaignTrail_temp.question_number + 1
     ] = tunnel(11627);
@@ -28664,7 +28820,7 @@ if (ans === 22302) {
 
     return false;
 }
-if (ans === 22902) {
+if (ans === 22902 || ans === 23702) {
     campaignTrail_temp.candidate_json[2]["fields"].first_name = "John";
     campaignTrail_temp.candidate_json[2]["fields"].last_name = "Schmitz";
     campaignTrail_temp.candidate_json[3]["fields"].first_name = "Benjamin";
@@ -28697,6 +28853,82 @@ if (ans === 22902) {
             e.muskieScreen();
         } else {
             console.error("muskieScreen missing");
+        }
+    }, 1);
+
+    return false;
+}
+if (ans === 23902 || ans === 24502) {
+    campaignTrail_temp.candidate_json[2]["fields"].first_name = "John";
+    campaignTrail_temp.candidate_json[2]["fields"].last_name = "Schmitz";
+    campaignTrail_temp.candidate_json[3]["fields"].first_name = "Ralph";
+    campaignTrail_temp.candidate_json[3]["fields"].last_name = "Nader/Others";
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12427);
+
+    console.log("MUSKIE TRIGGER HIT:", ans);
+    console.log("QUESTION:", campaignTrail_temp.question_number);
+    console.log("SCREEN FUNC:", e.muskieScreen);
+
+    campaignTrail_temp.input_locked = true;
+
+    if (!campaignTrail_temp.candidate_json?.[0]) {
+        console.error("candidate_json missing");
+        return false;
+    }
+
+    campaignTrail_temp.candidate_json[1]["fields"].first_name = "Edmund";
+    campaignTrail_temp.candidate_json[1]["fields"].last_name = "Muskie";
+    campaignTrail_temp.candidate_last_name = "Muskie";
+
+    campaignTrail_temp.candidate_image_url = "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Edmund_Muskie.png";
+    campaignTrail_temp.running_mate_last_name = "for President";
+    campaignTrail_temp.running_mate_image_url = "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Larry_OBrien.png";
+
+    setTimeout(() => {
+        if (typeof e.muskieScreen === "function") {
+            e.muskieScreen();
+        } else {
+            console.error("muskieScreen missing");
+        }
+    }, 1);
+
+    return false;
+}
+if (ans === 24101 || ans === 24301) {
+    campaignTrail_temp.candidate_json[2]["fields"].first_name = "John";
+    campaignTrail_temp.candidate_json[2]["fields"].last_name = "Schmitz";
+    campaignTrail_temp.candidate_json[3]["fields"].first_name = "Benjamin";
+    campaignTrail_temp.candidate_json[3]["fields"].last_name = "Spock/Hospers/Others";
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12827);
+
+    console.log("MCCARTHY TRIGGER HIT:", ans);
+    console.log("QUESTION:", campaignTrail_temp.question_number);
+    console.log("SCREEN FUNC:", e.mccarthyScreen);
+
+    campaignTrail_temp.input_locked = true;
+
+    if (!campaignTrail_temp.candidate_json?.[0]) {
+        console.error("candidate_json missing");
+        return false;
+    }
+
+    campaignTrail_temp.candidate_json[1]["fields"].first_name = "Eugene";
+    campaignTrail_temp.candidate_json[1]["fields"].last_name = "McCarthy";
+    campaignTrail_temp.candidate_last_name = "McCarthy";
+
+    campaignTrail_temp.candidate_image_url = "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Eugene_McCarthy.png";
+    campaignTrail_temp.running_mate_last_name = "for President";
+    campaignTrail_temp.running_mate_image_url = "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Larry_OBrien.png";
+
+    setTimeout(() => {
+        if (typeof e.mccarthyScreen === "function") {
+            e.mccarthyScreen();
+        } else {
+            console.error("mccarthyScreen missing");
         }
     }, 1);
 
@@ -28735,6 +28967,44 @@ if (ans === 21701 || ans === 21901 || ans === 22101) {
             e.wallaceScreen();
         } else {
             console.error("wallaceScreen missing");
+        }
+    }, 1);
+
+    return false;
+}
+if (ans === 23301 || ans === 23501) {
+    campaignTrail_temp.candidate_json[2]["fields"].first_name = "John";
+    campaignTrail_temp.candidate_json[2]["fields"].last_name = "Schmitz";
+    campaignTrail_temp.candidate_json[3]["fields"].first_name = "Benjamin";
+    campaignTrail_temp.candidate_json[3]["fields"].last_name = "Spock/Hospers/Others";
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13827);
+
+    console.log("MINK TRIGGER HIT:", ans);
+    console.log("QUESTION:", campaignTrail_temp.question_number);
+    console.log("SCREEN FUNC:", e.minkScreen);
+
+    campaignTrail_temp.input_locked = true;
+
+    if (!campaignTrail_temp.candidate_json?.[0]) {
+        console.error("candidate_json missing");
+        return false;
+    }
+
+    campaignTrail_temp.candidate_json[1]["fields"].first_name = "Patsy";
+    campaignTrail_temp.candidate_json[1]["fields"].last_name = "Mink";
+    campaignTrail_temp.candidate_last_name = "Mink";
+
+    campaignTrail_temp.candidate_image_url = "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Patsy_Mink.png";
+    campaignTrail_temp.running_mate_last_name = "for President";
+    campaignTrail_temp.running_mate_image_url = "https://raw.githubusercontent.com/yupperdoo/If-Not-Now-When-Images/refs/heads/main/Larry_OBrien.png";
+
+    setTimeout(() => {
+        if (typeof e.minkScreen === "function") {
+            e.minkScreen();
+        } else {
+            console.error("minkScreen missing");
         }
     }, 1);
 
