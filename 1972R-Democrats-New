@@ -27624,7 +27624,7 @@ if (
 }
 
 if (
-    (ans === 2677 || ans === 2678 || ans === 2679 || ans === 2680) &&
+    (ans === 2877 || ans === 2878 || ans === 2879 || ans === 2880) &&
     campaignTrail_temp.player_answers.includes(2203)
 ) {
     campaignTrail_temp.questions_json[
@@ -27633,7 +27633,7 @@ if (
 }
 
 if (
-    (ans === 2677 || ans === 2678 || ans === 2679 || ans === 2680) &&
+    (ans === 21077 || ans === 21078 || ans === 21079 || ans === 21080) &&
     campaignTrail_temp.player_answers.includes(2204)
 ) {
     campaignTrail_temp.questions_json[
