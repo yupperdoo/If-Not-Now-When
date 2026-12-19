@@ -27624,7 +27624,7 @@ if (
 }
 
 if (
-    (ans === 2877 || ans === 2878 || ans === 2879 || ans === 2880) &&
+    (ans === 2677 || ans === 2678 || ans === 2679 || ans === 2680) &&
     campaignTrail_temp.player_answers.includes(2203)
 ) {
     campaignTrail_temp.questions_json[
@@ -27633,7 +27633,7 @@ if (
 }
 
 if (
-    (ans === 21077 || ans === 21078 || ans === 21079 || ans === 21080) &&
+    (ans === 2677 || ans === 2678 || ans === 2679 || ans === 2680) &&
     campaignTrail_temp.player_answers.includes(2204)
 ) {
     campaignTrail_temp.questions_json[
@@ -30362,6 +30362,118 @@ if (
         campaignTrail_temp.question_number + 1
     ] = tunnel(12040);
 }
+// McCarthy
+if (
+    (ans === 22905 || ans === 22906 || ans === 22907 || ans === 22908)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12828);
+}
+if (
+    (ans === 22909)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12829);
+window.setTimeout(e.vpSwitcher, 1);
+campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 1, \"fields\": {\"candidate\": 201, \"running_mate\": 1132}}]");
+}
+if (
+    (ans === 22910)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12829);
+window.setTimeout(e.vpSwitcher, 1);
+campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 1, \"fields\": {\"candidate\": 201, \"running_mate\": 1119}}]");
+}
+if (
+    (ans === 22911)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12829);
+window.setTimeout(e.vpSwitcher, 1);
+campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 1, \"fields\": {\"candidate\": 201, \"running_mate\": 1116}}]");
+}
+if (
+    (ans === 22913 || ans === 22914 || ans === 22915 || ans === 22916)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12830);
+}
+if (
+    (ans === 22917 || ans === 22918 || ans === 22919 || ans === 22920)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12831);
+}
+if (
+    (ans === 22921 || ans === 22922 || ans === 22923 || ans === 22924)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12832);
+}
+if (
+    (ans === 22925 || ans === 22926 || ans === 22927 || ans === 22928)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12833);
+}
+if (
+    (ans === 22929 || ans === 22930 || ans === 22931 || ans === 22932)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12834);
+}
+if (
+    (ans === 22933 || ans === 22934 || ans === 22935 || ans === 22936)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12835);
+}
+if (
+    (ans === 22937 || ans === 22938 || ans === 22939 || ans === 22940)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12836);
+}
+if (
+    (ans === 22941 || ans === 22942 || ans === 22943 || ans === 22944)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12837);
+}
+if (
+    (ans === 22945 || ans === 22946 || ans === 22947 || ans === 22948)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12838);
+}
+if (
+    (ans === 22949 || ans === 22950 || ans === 22951 || ans === 22952)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12839);
+}
+if (
+    (ans === 22953 || ans === 22954 || ans === 22955 || ans === 22956)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(12840);
+}
 // Wallace
 if (
     (ans === 23105 || ans === 23106 || ans === 23107 || ans === 23108)
@@ -30652,6 +30764,149 @@ if (
     campaignTrail_temp.questions_json[
         campaignTrail_temp.question_number + 1
     ] = tunnel(13240);
+}
+// Mink
+if (
+    (ans === 23905 || ans === 23906 || ans === 23907 || ans === 23908)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13828);
+}
+if (
+    (ans === 24105 || ans === 24106 || ans === 24107)
+) {
+    if (window.campaignVars.partyUnity >= 15) {
+        campaignTrail_temp.questions_json[
+            campaignTrail_temp.question_number + 1
+        ] = tunnel(14228);
+    } else {
+        campaignTrail_temp.questions_json[
+            campaignTrail_temp.question_number + 1
+        ] = tunnel(14028);
+    }
+}
+if (
+    (ans === 23909 || ans === 24109 || ans === 24309)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13829);
+window.setTimeout(e.vpSwitcher, 1);
+campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 1, \"fields\": {\"candidate\": 201, \"running_mate\": 1120}}]");
+}
+if (
+    (ans === 23910 || ans === 24110 || ans === 24310)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13829);
+window.setTimeout(e.vpSwitcher, 1);
+campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 1, \"fields\": {\"candidate\": 201, \"running_mate\": 1128}}]");
+}
+if (
+    (ans === 23911 || ans === 24111 || ans === 24311)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13829);
+window.setTimeout(e.vpSwitcher, 1);
+campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 1, \"fields\": {\"candidate\": 201, \"running_mate\": 1115}}]");
+}
+if (
+    (ans === 24112)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13829);
+window.setTimeout(e.vpSwitcher, 1);
+campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 1, \"fields\": {\"candidate\": 201, \"running_mate\": 1114}}]");
+}
+if (
+    (ans === 24312)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13829);
+window.setTimeout(e.vpSwitcher, 1);
+campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 1, \"fields\": {\"candidate\": 201, \"running_mate\": 1118}}]");
+}
+if (
+    (ans === 23913 || ans === 23914 || ans === 23915 || ans === 23916)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13830);
+}
+if (
+    (ans === 23917 || ans === 23918 || ans === 23919 || ans === 23920)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13831);
+}
+if (
+    (ans === 23921 || ans === 23922 || ans === 23923 || ans === 23924)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13832);
+}
+if (
+    (ans === 23925 || ans === 23926 || ans === 23927 || ans === 23928)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13833);
+}
+if (
+    (ans === 23929 || ans === 23930 || ans === 23931 || ans === 23932)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13834);
+}
+if (
+    (ans === 23933 || ans === 23934 || ans === 23935 || ans === 23936)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13835);
+}
+if (
+    (ans === 23937 || ans === 23938 || ans === 23939 || ans === 23940)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13836);
+}
+if (
+    (ans === 23941 || ans === 23942 || ans === 23943 || ans === 23944)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13837);
+}
+if (
+    (ans === 23945 || ans === 23946 || ans === 23947 || ans === 23948)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13838);
+}
+if (
+    (ans === 23949 || ans === 23950 || ans === 23951 || ans === 23952)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13839);
+}
+if (
+    (ans === 23953 || ans === 23954 || ans === 23955 || ans === 23956)
+) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(13840);
 }
 // Bayh
 if (
