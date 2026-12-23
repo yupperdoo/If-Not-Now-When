@@ -11418,7 +11418,7 @@ const mccarthyWinsEnding = `
 
   <div style="margin-top:20px;text-align:center;">
     <button onclick="goToDemPart1()">Back</button>
-    <button onclick="goToChisholmWinsPart3()">Continue</button>
+    <button onclick="goToMcCarthyWinsPart3()">Continue</button>
   </div>
 
 </div>
@@ -12893,7 +12893,7 @@ You drive the rest of the way home.</p>
 <p style="text-align:center; margin-top:18px;"><i> - Anonymous</i></p>
 
   <div style="margin-top:20px;text-align:center;">
-    <button onclick="goToChisholmWinsPart3();">Back</button>
+    <button onclick="goToMinkWinsPart3();">Back</button>
   </div>
 </div>
 `;
