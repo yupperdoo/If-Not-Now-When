@@ -27873,9 +27873,13 @@ img.person_image {
 }
 img#candidate_pic {
   filter: sepia(33%);
+  height: 24%;
+  margin-left: 18.5%;
 }
 img#running_mate_pic {
   filter: sepia(33%);
+  height: 24%;
+  margin-right: 18.5%;
 }
 div#running_mate_image.person_image {
   filter: sepia(33%);
