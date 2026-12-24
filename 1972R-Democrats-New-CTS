@@ -27866,7 +27866,7 @@ style.innerHTML = `
   margin: 20px auto 0 auto;
 }
 div.inner_window_sign_display {
-  height: 175px;
+  height: 185px;
 }
 img.person_image {
   filter: sepia(33%);
@@ -27887,6 +27887,15 @@ div#running_mate_image.person_image {
 div.person_image {
   filter: sepia(33%);
 }
+#map_container svg {
+  width: 750px;
+  height: 400px;
+  margin-right: 50px;
+}
+#map_container {
+  height: 75%;
+  width: 75%;
+}
 /*
 img#candidate_pic {
   height: 175px;
@@ -27900,11 +27909,6 @@ img#running_mate_pic {
 }
 div.container {
     width: 87.5%;
-}
-#map_container svg {
-  width: 800px;
-  height: 400px;
-  margin-left: 50px;
 }
 */
  .inner_window_question h3 {
