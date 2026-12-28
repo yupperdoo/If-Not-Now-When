@@ -8306,7 +8306,7 @@ const mcgovernWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -8802,33 +8802,26 @@ const mcgovernWinsEnding = `
 
 <div id="mcgovernWinsPart3" style="display:none;">
 
-<h3><b>A Future to Believe In</b></h3>
-<p><b>The New York Times</b><br><b>July 19, 2020</b><br><b>By Alexander Burns and Maggie Haberman</b></p>
+<h3><b>George McGovern was right. We need a Universal Basic Income.</b></h3>
 
-<p>Nearly half a century after George McGovern reshaped the Democratic Party and reoriented American liberalism around grassroots activism, antiwar politics, and small-dollar fundraising, another insurgent senator from the party’s left flank has captured its presidential nomination amid one of the most turbulent moments in modern American history.</p>
+<p><b>The New York Times</b><br><b>December 1, 2026</b><br><b>By Cade Metz and Cecilia Kang</b></p>
 
-<p>Senator Bernie Sanders of Vermont enters the general election campaign against President Donald Trump with a Democratic coalition that, to many political historians, bears striking similarities to the movement McGovern assembled in 1972. Younger voters have surged into the political process once again. College-educated suburban voters continue drifting toward the Democratic Party. Large numbers of independents and first-time participants have rallied behind a campaign built less around party machinery than ideological commitment and grassroots enthusiasm.</p>
+<p>54 years ago, President Richard Nixon lost re-election in one of the greatest upsets of American history to a little known progressive from South Dakota. George McGovern’s improbable victory was driven by a grassroots mobilization of young voters, minorities, and issue-oriented activists - a mobilization that overtook the labor leaders and machine bosses who controlled the Democratic Party at the time, and completely changed how Democratic politics would work. McGovern’s presidency was marred by rapid - if uneven - withdrawal from Vietnam, along with a series of domestic spending proposals that mostly stalled in a hostile and factionalized Congress. In spite of a rocky start to his presidency, the decline in inflation and cooldown of tensions with the USSR led to a stabilization of his approvals by 1976, which he used to win a narrow re-election over former Treasury Secretary of John Connally. This rebound was, unfortunately, short-lived, as President McGovern faced the compounding crises of an oil shortage and a hostage taking in Iran. And in spite of his successes - normalizing relations with China, returning the Panama Canal, passing the landmark Camp David Accords - Mr. McGovern’s second term ended in a thud.</p>
 
-<p>Yet the parallels extend beyond coalition politics. Like McGovern before him, Mr. Sanders secured the nomination during a period of deep national unease. The coronavirus pandemic has disrupted daily life across the country, killing more than 130,000 Americans and pushing unemployment to levels not seen since the Great Depression. Abroad, long-standing American alliances have frayed, while tensions with China, Russia, and Iran continue to escalate. Weeks of nationwide protests following the killing of George Floyd have further intensified political divisions and renewed debates about policing, inequality, and the legitimacy of public institutions.</p>
+<p>One of the most unusual (and overlooked) proposals introduced by McGovern’s insurgent campaign was the so-called Demogrant program - a universal $1,000 a year payment to every American - meant as both a substitute and a replacement to the existing labyrinthine bureaucracy of welfare. Yet despite winning two terms, President McGovern could not get the Demogrant program past Congress. Despite a series of ringing endorsements from the nation’s leading economists, the momentum stalled in the Spring of 1974 - the liberals believed it would worsen conditions for the working class, while conservatives thought it unfair to just give people money willy-nilly. The legislative effort collapsed entirely that summer, as McGovern geared up to campaign for his party in the Midterms and as focus turned towards the burgeoning prosecution of former President Nixon for his role in the Watergate break-in. In 1975, a more limited, means-tested negative income tax was passed instead of the Demogrant, with support mostly from moderates of both parties.</p>
 
-<p>Against that backdrop, Mr. Sanders has framed his candidacy not as a restoration of stability but as a call for structural political and economic change. His campaign slogan, “A Future to Believe In,” echoes themes that have defined reform-oriented Democratic politics since the McGovern era: skepticism toward concentrated power, distrust of political insiders, and the belief that ordinary citizens can fundamentally reshape public life.</p>
+<p>Today, McGovern’s <i>Income Security Act</i> is largely overlooked as a wonkish tax credit in the broader welfare system. Unlike the proposed Demogrant program, the ISA established a limited negative income tax through a tax rebate to households with incomes below a specified threshold. The IRS calculates the size of the rebate based on reported income and family size, and the payment gradually falls as earnings rise. It’s, for all intents and purposes, a fairly mundane part of the tax code, unlike his more ambitious Demogrant proposal.</p>
 
-<p>“You cannot understand Sanders without understanding McGovern,” said Julian Zelizer, a presidential historian at Princeton University. “The idea that campaigns should rely on small donors, volunteer networks, younger voters, and issue-driven activism rather than party bosses really begins in 1972. Sanders is operating inside a Democratic Party that McGovern, in many ways, helped create.”</p>
+<p>But what if McGovern was onto something? It would be another 48 years for the concept of a universal income floor to be brought up again in national politics - by quixotic billionaire Andrew Yang six years ago. But today, it’s more relevant than ever. Thanks to the rapidly growing power of artificial intelligence, American jobs are being automated at faster and faster rates - and not just at the entry level in retail or consumer support. Thanks to productivity advances in the workplace, unemployment is also rising amongst college-educated workers in finance, business management, computer science, and engineering. Simply put, we do not have enough jobs to keep up with the rising tide of the unemployed. And this discrepancy will only continue to grow - likely to astronomical rates by the end of the decade.</p>
 
-<p>The similarities have not gone unnoticed among Republicans. President Trump and his allies have repeatedly sought to portray Mr. Sanders as an ideological extremist disconnected from middle-class voters, reviving lines of attack once directed at McGovern during the height of the Cold War. Conservative commentators have openly compared the Vermont senator’s candidacy to the Democratic Party’s leftward shift in the early 1970s, warning that the country is once again drifting toward political radicalism during a moment of domestic unrest.</p>
+<p>So what can be done about this? The obvious solution would be to halt - or at the very least slow down - the development of AI. We can also pursue more marquee solutions such as restrictions to layoffs caused by advances in AI. But such proposals are often harder to design and even harder to implement. Not to mention, President Trump has gone all in on the AI boom. Even in light of the Democratic landslide in this year’s midterm elections, Democrats would need at least some Republican support to override the president’s inevitable veto of any federal regulations on AI development. This leaves only the states to take what limited action they can on this emerging threat.</p>
 
-<p>But many Democrats argue that the comparison overlooks how dramatically the country has changed since McGovern’s time. Policies once considered politically marginal, including universal health care expansion, tuition-free public college, and aggressive climate legislation, now command broad support among Democratic voters. Within the party itself, younger activists increasingly view the cautious centrism that dominated Democratic politics in the 1990s and early 2000s as inadequate for the scale of the nation’s current crises.</p>
+<p>That leaves us with a limited window of opportunity. Democrats will have to wait to take legislative action on AI until 2029 at the earliest, when the party will (very likely) win the White House along with a Democratic Congress. But by then, it might be too little, too late to do stop. So what could be done once we reach the point of no return? This is where McGovern’s Demogrant proposal comes in. If AI really does become so powerful as to drive unemployment above 25 or even 50 percent, then demanding that everyone provide for themselves is simply unfeasible. Even if we are to assume that the ranks of the unemployed will return to school or start a business or join the trades, how would they afford to do so without any income? Universal basic income solves this issue.</p>
 
-<p>Mr. Sanders’s nomination also reflects the culmination of changes that have steadily transformed Democratic politics over decades. The small-donor fundraising systems pioneered during McGovern’s campaign have evolved into massive online networks capable of competing with traditional party structures. Activist organizations now exert greater influence over the party’s direction than many elected officials. And social movements, rather than political machines, increasingly drive the energy of Democratic presidential campaigns.</p>
+<p>None of this is to say that a modern-day Demogrant program would be easy to pass, or easy to administer. Even in the heyday of congressional liberalism, McGovern couldn’t get it passed by Congress. But unlike 50 years ago, universal basic income is simply far more popular today. Much of the complex bureaucratic web of welfare programs that existed back then have been trimmed down or cut entirely in the years since. Of course, voters today are just as concerned about inflation as they were back then, but unlike in the 1970s, when voters were accustomed to a healthy welfare state and plenty of jobs, the risks of unemployment pose a much more serious problem. In addition, the stigma of relying on welfare isn’t nearly as strong as it was back then. Simply put, the American people are far more open to this marquee proposal than many pundits would assume.</p>
 
-<p>Even some Democrats who remain skeptical of Mr. Sanders privately acknowledge the historical resonance of his candidacy. The Democratic Party that once treated McGovern as an electoral cautionary tale has, over time, absorbed many of the reforms and assumptions his movement introduced. Today’s Democratic coalition is more secular, more suburban, younger, and more ideologically polarized than the party McGovern inherited in 1972.</p>
-
-<p>Whether Mr. Sanders can succeed where McGovern struggled remains uncertain. National polls show a deeply divided electorate, and President Trump retains intense loyalty among Republican voters despite mounting crises. Yet as the country enters one of the most volatile general elections in generations, the echoes of 1972 have become increasingly difficult to ignore.</p>
-
-<p>“Every era of political upheaval revives old arguments about what the Democratic Party is supposed to be,” said Leah Wright Rigueur, a political historian at Harvard University. “In moments like this, the McGovern legacy tends to reappear, because it speaks to a recurring belief that American politics can be rebuilt from the ground up.”</p>
-
-<p>For many Democrats, that belief now stands at the center of the party once again.</p>
-
+<p>There’s no telling what’s going to happen with AI in the next few years. But the wave of cyberattacks that have hit our financial institutions and threatened our critical infrastructure has shown us that we are running out of time to act. If we don’t prepare for an economy in which artificial intelligence can do the majority of jobs, then we won’t have an economy to defend in the first place. America needs a full universal basic income to support the rising tide of unemployed workers and give people the cushion they need to both survive and thrive in the modern world.</p>
+  
   <div style="margin-top:20px;text-align:center;">
     <button onclick="goToDemPart2()">Back</button>
     <button onclick="goToMcGovernWinsPart4()">Continue</button>
@@ -8934,7 +8927,7 @@ const humphreyWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -9431,43 +9424,42 @@ const humphreyWinsEnding = `
 
 <div id="humphreyWinsPart3" style="display:none;">
 
-<h3><b>2002 PBS Documentary</b></h3>
+<h3><b>PBS c. 2002</b></h3>
 <p><b style="font-size: 15px;">"The Happy Warrior: Hubert Humphrey and the Election of 1972"</b></p>
 
 <b>NARRATOR:</b></p>
-<p>By 1972, Hubert Humphrey had spent most of his adult life in public service. He had risen from mayor of Minneapolis to United States senator, then to vice president, and finally to Democratic nominee in 1968. After his narrow loss to Richard Nixon that year, many assumed Humphrey’s presidential ambitions were over.</p>
+<p>By 1972, Hubert Humphrey had spent most of his adult life in public service. He had risen from mayor of Minneapolis to United States Senator, then to Vice President, and finally to Democratic nominee in 1968. After his narrow loss to Richard Nixon that year, many Democrats were ready to move on from the aging Happy Warrior.</p>
 
-<p>But Humphrey never framed his career around specific legislative wins and losses. He didn’t count favors or hold grudges. For Mr. Humphrey, politics was always about progress at all costs, no matter how slow or uneven it may come.</p>
+<p>But Humphrey never kept score when it came to particular legislative accomplishments. He didn’t count favors or hold grudges. For Mr. Humphrey, politics was always about progress at all costs, no matter how slow or uneven it may come.</p>
 
-<p><i>"I’ve always believed that government can be a force for good. Not overnight. Certainly not all at once. But one step at a time."</i></p>
+<p><i>‘I’ve always believed that government can be a force for good in people’s lives. Not overnight, of course, and certainly not all at once. But one step at a time.’</i></p>
 
 <b>NARRATOR:</b></p>
-<p>Humphrey’s 1972 campaign reflected that philosophy. Rather than trying to promise a sweeping ideological change, he emphasized his experience and legislative accomplishments. More than that, he emphasized continuity with the traditional New Deal tradition. His speeches focused on expanding educational opportunity, strengthening labor protections, and addressing poverty through incremental structural reforms.</p>
+<p>Humphrey’s second campaign for president in 1972 reflected that philosophy. Rather than making promises of a sweeping ideological presidency like his main rival, Senator George McGovern of South Dakota, Mr. Humphrey emphasized his long experience in Washington and the legislative accomplishments he helped negotiate in the Senate and as Vice President. More than that, he represented a natural evolution of the New Deal tradition that President Roosevelt had begun decades prior. His speeches were focused most on strengthening labor protections and addressing the scourge of poverty through incremental expansions to President Johnson’s Great Society.</p>
 
-<p>His campaign stops often felt like the kind of informal conversations he’d have when he first ran for Mayor 30 years prior. Mr. Humphrey spoke comfortably about the minutiae of congressional procedure, committee negotiations, and the practical challenges of passing substantive legislation. While critics on the left sometimes described this approach as old-fashioned, his base found it reassuring, almost comforting, during a period of deeply political turbulence.</p>
+<p>His campaign stops were often far more personal than those of his contemporaries - or those of the odious President Nixon. In fact, they often reflected the kinds of small crowds he’d frequent when he first ran for Mayor of Minneapolis 30 years prior. Mr. Humphrey spoke comfortably about the minutiae of congressional procedure and the grueling work of everyday committee negotiations, but his heart was always focused on the experiences of the people whose votes he would ask for. While the young folks of the New Left oftentimes described this approach as old-fashioned - even antiquated - his loyal base of supporters found it reassuring, almost comforting, during a period of deep political turbulence.</p>
 
-<p>Humphrey’s coalition reflected the Democratic Party’s traditional base. Labor unions played a central role, particularly in the Midwest and Northeast. Minority voters, who remembered Humphrey’s early advocacy for civil rights, remained an important part of his support. At the same time, Humphrey’s reputation for moderation helped him maintain credibility among older suburban voters uneasy with the political upheaval of recent years.</p>
+<p>Humphrey’s coalition reflected the Democratic Party’s traditional base of support that Jack Kennedy had helped ignite in 1960. Labor unions certainly played a central role, particularly in the Midwest and Northeast. Black voters, who remembered Mr. Humphrey’s early advocacy for Civil Rights, were also an important element of his support in the cities. At the same time, Mr. Humphrey’s growing reputation for moderation - his transition from the Happy Warrior to an elder statesman - helped him maintain credibility among older more conservative suburban voters who might’ve been more easily swayed by the siren calls of Mr. Nixon’s Silent Majority, had the Democrats nominated a different candidate.</p>
 
-<p>Election night unfolded slowly. Early returns showed a closely contested race across several industrial states. As the results came in from Michigan, Pennsylvania, and Illinois, the outlines of Humphrey’s coalition became clear. By the early morning hours, Humphrey had secured enough electoral votes to claim victory.</p>
+<p>Election night unfolded slowly - painstakingly so. The earliest returns showed a closely contested race across several industrial states spanning the Farm Belt to the Atlantic Coast. As the results finally came in from Michigan, Pennsylvania, and Illinois, the outlines of Humphrey’s winning coalition became clear. By the early morning hours, the former Vice President had secured enough electoral votes to claim victory.</p>
 
-<p>For many Democrats, the moment felt like a restoration of what was rightfully their’s. After years of internal conflict, Humphrey’s victory suggested that the party’s traditional coalition still had national appeal.</p>
+<p>For many Democrats, the moment was not one of exuberance or celebration but one of relief. It felt like a restoration of what was rightfully theirs; of what was stolen from them four years prior. (Fittingly enough, Mr. Nixon did not call to concede until the following night.) After years of internal conflict and dissent within his party, Mr. Humphrey’s victory suggested that the Democratic Party’s traditional coalition still had enough national appeal to win an election.</p>
 
-<p>Humphrey entered office with a clear set of priorities. Chief among them was healthcare reform, an issue he had championed throughout his Senate career. While proposals for national health insurance had circulated for decades, previous efforts had stalled due to political opposition from the right and institutional resistance from the AMA.</p>
+<p>Hubert Humphrey entered office with a clear set of priorities. Chief among them was healthcare reform, an issue he had championed throughout his Senate career and in which he had seen partial success with the passage of Medicare and Medicaid during the Johnson years. While many proposals for a national health insurance system had circulated for decades, every previous effort had stalled due to political opposition from the segregated south and institutional resistance from the American Medical Association and other allied business groups.</p>
 
-<p>Humphrey approached the issue pragmatically. Rather than pushing for a sweeping overhaul, his administration worked with congressional leaders to craft a compromise proposal that dramatically expanded coverage while preserving the existing system of private insurance.</p>
+<p>So rather than pushing for a sweeping overhaul to the American healthcare system, the Humphrey Administration worked day and night with congressional leaders to craft a compromise proposal that dramatically expanded coverage while preserving the existing system of private insurance - thus blunting the expected wave of opposition.</p>
 
-<p>Negotiations stretched through much of 1973. Labor leaders pushed for universal coverage, but Humphrey never had enough votes to overcome a filibuster. A coalition of moderate and conservative Democrats along with a few liberal Republicans took the lead on crafting the bill. Humphrey played a quieter role - behind the scenes - in shaping the final proposal, drawing on his long relationships in Congress and his personal favorability.</p>
+<p>Negotiations on the bill stretched through much of 1973. Labor leaders still pushed for complete universal coverage, but Humphrey never had enough votes for their proposal to overcome a filibuster. A coalition of moderate and conservative Democrats along with a few liberal Republicans took the lead on crafting the bill. Humphrey played a quieter role - behind the scenes - in shaping the final proposal, drawing on his long relationships in Congress and his high personal favorability ratings.</p>
 
-<p>The American Health Security Act passed in late 1973, guaranteeing federal healthcare coverage for children, low-income families, and certain categories of workers. It also strengthened employer-based coverage requirements and increased federal support for community health centers.</p>
+<p>The <i>American Health Security Act</i> passed with just 60 votes in the Senate in late 1973, guaranteeing federal healthcare coverage for children, low-income families, and certain categories of essential workers. It also strengthened employer-based coverage requirements and increased federal support for community health centers - both programs which appealed to many moderate Republicans.</p>
 
-<p>The Humphrey bill obviously didn’t create universal healthcare, but it represented the most significant expansion of federal health policy since the creation of Medicare and Medicaid. Humphrey described the legislation as his most prized unfinished work, but historians later viewed it as a crucial step in the gradual expansion of American healthcare coverage that would finally culminate in President Clinton’s passage of universal healthcare twenty years later.</p>
+<p>The Humphrey bill obviously didn’t create universal healthcare - that wasn’t the point. But it represented the most significant expansion of federal health policy since the creation of Medicare and Medicaid. Humphrey described the legislation as his most prized unfinished work, but historians later viewed it as a crucial step in the gradual expansion of American healthcare coverage that would finally culminate in President Clinton’s passage of universal healthcare twenty years later.</p>
 
-<p>Humphrey’s presidency reflected his legislative style: incremental, pragmatic, and grounded in the grueling work of coalition-building. Humphrey was a realist at heart. He was also infectiously optimistic. No matter how many bleeding-heart liberals snubbed what they could only describe as Mr. Humphrey’s “outdated” style of politicking, they couldn’t deny that it got results.</p>
+<p>Humphrey’s presidency, in many ways, reflected his legislative style: incremental, pragmatic, and grounded in the grueling, thankless work of coalition-building. Humphrey was infectiously optimistic at heart, and a realist when it counted most. No matter how many bleeding-heart liberals snubbed what they could only describe as Mr. Humphrey’s “outdated” style of politicking, they couldn’t deny that it got results.</p>
 
-<p>In retrospect, Humphrey’s 1972 victory is often seen as the final moment when the New Deal coalition fully asserted itself at the national level. His presidency bridged two eras: the politics of mid-century liberalism and the Reagan realignment that would define the late twentieth century.</p>
+<p>In retrospect, Humphrey’s 1972 victory is often seen as the final moment when the New Deal coalition fully asserted itself at the national level - the final maturation of bureaucratic, wonkish, Great Society liberalism. His presidency bridged two distinct eras: the politics of mid-century liberalism and the movement conservatism of the Reagan realignment that would define the late twentieth century.</p>
 
-<p>For Humphrey, however, the election represented something simpler. After decades in public life, he finally had the opportunity to govern in the spirit he had long championed: optimistic, pragmatic, and rooted in the belief that politics could still improve people’s lives - one step at a time.</p>
-
+<p>For President Humphrey, however, the election of 1972 represented something far simpler. After decades in public life, he finally had the opportunity to govern in the spirit he had long championed: optimistic, empathic, and rooted in the belief that politics could still improve people’s lives - one step at a time.</p>
 
   <div style="margin-top:20px;text-align:center;">
     <button onclick="goToDemPart2()">Back</button>
@@ -9574,7 +9566,7 @@ const muskieWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -10073,109 +10065,97 @@ const muskieWinsEnding = `
 
 <p><b><i>2014 University Lecture Transcript</i></b><br>
 <i>University of California, Berkeley - Department of Atmospheric Science</i><br>
-<i>Lecture: “The Warming That Never Happened”</i></p>
+<i>Lecture: ‘Environmental Implications of the U.S. Energy Transition’</i></p>
 
-<p><i>April 8, 2014</i></p>
+<p><i>April 22, 2018</i></p>
 
 <p><b>PROFESSOR INEZ FUNG:</b></p>
 
-<p><i>Let me ask a quick question before we begin.</i></p>
+<p><i>Let me ask a quick question for the class.</i></p>
 
-<p><i>Has anyone here ever heard the term climate change?</i></p>
+<p><i>Has anyone here ever heard of the term ‘global warming’?</i></p>
 
-<p><i>(A quiet pause. A few students glance at one another. Only a couple hands are raised.)</i></p>
+<p><i>(A brief pause. A few students glance at one another. Only a couple raise their hands.)</i></p>
 
-<p><i>That's okay. Most people haven't. Outside of a handful of research departments, it's not something that comes up very often.</i></p>
+<p><i>Okay. That's okay. Most people haven't. Outside of a handful of geological research departments, and maybe NOAA, it's not a concept that comes up very often.</i></p>
 
-<p><i>But for a brief period in the late 1970s and early 1980s, a small number of scientists began wondering whether the Earth’s climate might be changing - slowly, almost imperceptibly - as a result of industrial emissions.</i></p>
+<p><i>But for a brief period in the late 1970s and early 1980s, a small number of scientists began wondering whether the Earth’s climate might be changing - slowly, perhaps - as a result of carbon emissions from mid-20th century industrial processes.</i></p>
 
-<p><i>It's one of the more unusual near-discoveries in modern science.</i></p>
+<p><i>It's one of the most unusual near-discoveries in modern science, although it’s often hard to analyze those kinds of things in hindsight.</i></p>
 
-<p><i>And to understand why it never became more than that, you have to go back to the Muskie administration.</i></p>
+<p><i>(A few chuckles are heard throughout the room.)</i></p>
 
-<p><i>When Edmund Muskie entered office in 1973, the country faced a cluster of overlapping problems: rising inflation, unstable energy prices, visible air and water pollution, and growing concerns about long-term fuel supply. Fossil fuels still dominated the economy, but policymakers were beginning to worry about their durability - both economically and physically.</i></p>
+<p><i>And to understand why it never became more than that, you have to go back to the Muskie administration of the 1970s.</i></p>
 
-<p><i>Muskie approached the issue less as an environmental crusade and more as a planning problem. His administration framed energy reform as a way to stabilize prices, reduce volatility, and preserve natural resources for the long term.</i></p>
+<p><i>When Edmund Muskie entered office in 1973, the United States faced a cluster of overlapping problems: rising inflation, unstable energy prices, visible air and water pollution, and growing concerns about the sustainability of our long-term fuel supply. At the time, we still used fossil fuels to power over 90 percent of our energy needs, but many policymakers were beginning to worry about their durability - both economically and physically.</i></p>
+
+<p><i>President Muskie didn’t approach the issue as an environmental crusade, in spite of his reputation. He instead approached it more as an economic planning problem. His administration framed the need for energy reform as a way to stabilize prices and reduce our reliance on autocratic regimes in the Mideast for the importation of oil.</i></p>
 
 <p><i>The Clean Air, Water, and Energy Act of 1974 - often referred to simply as the Muskie Energy Package - was one of the most ambitious infrastructure programs of the twentieth century.</i></p>
 
-<p><i>It funded large-scale nuclear power expansion, accelerated hydroelectric development, invested in early solar and wind technologies, and tightened emissions standards across heavy industry. It also provided federal incentives for utilities to transition away from coal and oil toward cleaner and more stable energy sources.</i></p>
+<p><i>It funded large-scale nuclear power expansion, accelerated hydroelectric development, invested in early solar and wind technologies, and tightened emissions standards across multiple heavy industrial sectors. It also provided federal incentives for existing utilities to transition away from coal and oil and towards cleaner and more stable energy sources such as solar and wind power - which provides for about 50 percent of our energy needs today.</i></p>
 
 <p><i>At the time, the language used was different from what you might expect today.</i></p>
 
-<p><i>White House memos frequently described fossil fuels as legacy energy - not because of environmental concerns, but because they were finite, price-volatile, and increasingly inefficient compared to emerging technologies.</i></p>
+<p><i>White House memos frequently described fossil fuels as being what they considered ‘legacy energy’ - not because of environmental concerns, but because they were finite, volatile to pricing conditions, vulnerable to our relationships with the Mideast, and increasingly inefficient compared to emerging new technologies.</i></p>
 
-<p><i>There was also a strong conservationist argument. Muskie spoke often about preserving forests, protecting waterways, and reducing industrial smoke and smog. These ideas resonated with a public already concerned about visible environmental damage.</i></p>
+<p><i>There was also a strong conservationist argument, of course. Muskie spoke often about the need to preserve our forests and protect our waterways. His administration also emphasized the importance of reducing smoke and smog in America’s fraying industrial cities. These ideas resonated with a public already concerned about visible environmental damage that they were reading about in the papers.</i></p>
 
-<p><i>What few people realized at the time was that this transition would also dramatically slow the growth of industrial emissions.</i></p>
+<p><i>But what few people realized at the time was that this transition would also dramatically slow the growth of carbon emissions, before ultimately putting a near-stop to it entirely by the 2000s.</i></p>
 
-<p><i>And that's where the science gets interesting.</i></p>
+<p><i>And that's where the science plays a role.</i></p>
 
-<p><i>By the late 1970s, a handful of atmospheric researchers began studying long-term temperature records and carbon dioxide levels. Some early findings suggested that increased emissions from fossil fuels might gradually warm the Earth's atmosphere.</i></p>
+<p><i>By the late 1970s, a handful of atmospheric researchers began studying long-term temperature records over the course of the past two centuries - and compared the records to atmospheric carbon dioxide levels. Some early findings suggested that increased emissions from fossil fuels might gradually warm the Earth's atmosphere by absorbing heat from the planet and preventing it from radiating out into Space.</i></p>
 
-<p><i>But the data was… inconclusive.</i></p>
+<p><i>But the data was… inconclusive, at the very least.</i></p>
 
-<p><i>The United States - previously one of the fastest-growing emitters - had begun shifting toward nuclear and renewable energy sources. Industrial emissions were flattening earlier than expected. Some regions even saw modest declines.</i></p>
+<p><i>The United States - previously one of the fastest-growing emitters - had begun shifting toward nuclear and renewable energy sources during the mid-70s due to the Muskie Energy Package. Industrial emissions began to flatten - far earlier than would’ve been expected had the existing trends continued. Some regions even saw modest declines as early as 1981.</i></p>
 
-<p><i>So researchers saw hints - small variations, gradual trends - but nothing dramatic enough to draw firm conclusions.</i></p>
+<p><i>So researchers saw some gradual trends, but nothing dramatic enough to draw a firm conclusion on whether global warming was in fact a cause for concern.</i></p>
 
 <p><b>STUDENT:</b></p>
 
-<p><i>So they thought the planet might be warming?</i></p>
+<p><i>So they thought the planet might be heating up like a greenhouse?</i></p>
 
 <p><b>PROFESSOR FUNG:</b></p>
 
-<p><i>Some of them did. But they weren't sure. The signal was weak, and there were competing explanations. Natural climate variability, ocean cycles, measurement inconsistencies - all of those factors made it difficult to isolate any long-term trend.</i></p>
+<p><i>Some of them did. But they weren't sure. As we all know, causation is not correlation - the data was too weak, and there were competing explanations. Natural climate variability, ocean cycles, measurement inconsistencies - all of those factors made it difficult to isolate any long-term trend.</i></p>
 
-<p><i>And because emissions growth slowed so early, the data never became dramatic enough to force the issue.</i></p>
+<p><i>And because emissions growth slowed so rapidly, the data was never strong enough to force the scientific community to take the issue too seriously.</i></p>
 
 <p><b>STUDENT:</b></p>
 
-<p><i>But wasn't the energy transition mostly because of the oil shocks?</i></p>
+<p><i>But wasn't the energy transition mostly due to the oil shocks?</i></p>
 
 <p><b>PROFESSOR FUNG:</b></p>
 
 <p><i>That's the interesting historical question.</i></p>
 
-<p><i>Yes, the oil shocks of the 1970s played a major role. Rising prices pushed utilities toward more stable alternatives to existing fossil fuels. But Muskie’s legislation accelerated the shift and baked it into our energy supply lines. Nuclear plants, hydroelectric facilities, and early renewables were built on a scale that wouldn't have occurred otherwise.</i></p>
+<p><i>Yes, the oil shocks of the 1970s played a major role. The utilities couldn’t be sure their prices wouldn’t skyrocket from foreign engagements outside of their control, and many looked to diversify their energy holdings. But Muskie’s legislation accelerated the shift dramatically and baked it into our energy supply lines. Nuclear plants, hydroelectric facilities, and early renewables were built on a scale that likely wouldn’t have occurred otherwise.</i></p>
 
 <p><i>So it's hard to separate cause and effect.</i></p>
 
-<p><i>Did the economy push the transition?</i></p>
+<p><i>Did the economy push the transition? Did environmentalism drive it? Did technological change make it inevitable?</i></p>
 
-<p><i>Did environmentalism drive it?</i></p>
+<p><i>Probably all three. Unfortunately, we probably will never know. But the result was the same either way, so … I guess it didn’t matter?</i></p>
 
-<p><i>Did technological change make it inevitable?</i></p>
+<p><i>(A brief few chuckles, again.)</i></p>
 
-<p><i>Probably all three.</i></p>
+<p><i>By the mid-1980s, the United States had largely transitioned away from heavy reliance on fossil fuels. Our emissions levels declined, our air quality improved dramatically, and energy prices finally came back down to Earth.</i></p>
 
-<p><i>But the result was the same.</i></p>
+<p><i>Other countries soon followed. It was because of President Nixon's visit to China, for instance, that Chinese Premier Deng Xiaoping was able to build up his country's energy sector so rapidly.</i></p>
 
-<p><i>By the mid-1980s, the United States had largely transitioned away from heavy reliance on fossil fuels. Emissions levels stabilized, air quality improved, and energy prices came down.</i></p>
+<p><i>And the early climate hypothesis ultimately faded away from public attention and retreated into the throes of academia.</i></p>
 
-<p><i>Other countries soon followed. It was because of President Nixon's visit to China, for instance, that Deng Xiaoping was able to build up his country's energy sector so rapidly.</i></p>
-
-<p><i>And the early climate hypothesis quietly faded away.</i></p>
-
-<p><i>Without a strong warming signal, research funding shifted elsewhere. Climate modeling has remained a niche academic field. The idea that industrial emissions might influence global temperature never developed into a major scientific or political issue.</i></p>
+<p><i>Without a strong signal of atmospheric warming, the government shifted its research funding elsewhere. As of today, climate modeling has remained a fairly niche academic field. The idea that industrial emissions might influence global temperature never developed into a major scientific or political issue, though by now, the possibility is certainly taken seriously by many leading scientists.</i></p>
 
 <p><b>Professor Fung pauses.</b></p>
 
 <p><i>History is full of problems discovered too late.</i></p>
 
-<p><i>This may be one of the few cases where a potential problem was unintentionally addressed before it was fully understood.</i></p>
+<p><i>This may be one of the few cases where a potential problem was unintentionally addressed before it was fully understood. I cannot think of another possible problem this grand which was solved in this manner.</i></p>
 
-<p><i>Muskie’s reforms were designed to fight inflation, stabilize energy markets, and conserve natural resources.</i></p>
-
-<p><i>They were not intended to influence the global climate.</i></p>
-
-<p><i>But by accelerating the transition away from fossil fuels in the 1970s and 1980s, those policies may have prevented the atmospheric conditions that would have made long-term warming more visible.</i></p>
-
-<p><i>Today, climate research remains a small field - largely focused on natural climate variation and long-term atmospheric modeling. The possibility of human-driven warming is still discussed occasionally, but without strong evidence, it has never moved beyond theoretical debate.</i></p>
-
-<p><i>It's one of the quieter turning points in modern history.</i></p>
-
-<p><i>Are there any questions?</i></p>
+<p><i>So, we’re almost out of time for today. Are there any questions?</i></p>
 
   <div style="margin-top:20px;text-align:center;">
     <button onclick="goToDemPart2()">Back</button>
@@ -10789,40 +10769,37 @@ const wallaceWinsEnding = `
 
 <p>For decades, Wallace’s brief administration occupied an uneasy place in American political memory. His presidency, which lasted from 1973 until his resignation in 1974 following corruption charges and impeachment proceedings, was often treated as an aberration born out of the political chaos of the early 1970s.</p>
 
-<p>But in recent years, scholars have begun revisiting Wallace’s presidency less as a historical detour and more as an early expression of the populist realignment that would later reshape both political parties.</p>
+<p>But in recent years, scholars have begun revisiting the understanding of Wallace’s presidency, with some challenging the idea of its role as a historical detour, and more as an early expression of the populist anger that would later reshape both political parties in the aftermath of the Great Recession.</p>
 
-<p>Now, in the final days of the Trump presidency, those comparisons have moved from academic journals into mainstream political discussion.</p>
+<p>Now, in the final days of the Trump presidency, those comparisons have moved from academic journals into the mainstream, from Jimmy Kimmel’s talk show to the comments sections of Daily Kos and the timeline feeds of ‘Election Twitter.’</p>
 
-<p>"There are obvious differences between the two men, both stylistically and ideologically," said Beverly Gage, a historian at Yale University who studies modern conservatism and political institutions. "But what connects Wallace and Trump is the way both men positioned themselves against established political systems while simultaneously using the machinery of government for intensely personal and political ends."</p>
+<p>‘There are obvious differences between the two men, both stylistically and ideologically," said Beverly Gage, a historian at Yale University who studies modern conservatism and political institutions. "But what connects Wallace and Trump is the way both men positioned themselves against established political systems while simultaneously using the machinery of government for intensely personal and political ends. There is a common willingness to speak out of both sides of one’s mouth. ‘Do as I say, not as I do’ should be the motto of the angry populist.’</p>
 
-<p>Wallace entered office after the chaotic 1972 election, defeating President Nixon in one of the most turbulent campaigns in modern history. Though initially dismissed by many national Democrats as a regional populist candidate with limited appeal outside the South, Wallace managed to assemble an unstable coalition of white working-class voters, disaffected Democrats, and anti-establishment independents frustrated by inflation, unrest, and distrust of federal institutions.</p>
+<p>Wallace entered office after the chaotic 1972 election, defeating President Nixon in one of the most turbulent campaigns in modern history. Though initially dismissed by many national Democrats as a regional underdog with limited appeal outside the South, Wallace managed to assemble an unstable coalition of white working-class voters, disaffected conservative Democrats, politically syncretic independents frustrated by rising inflation and opposed to President Nixon both on the left and the right.</p>
 
-<p>Once in office, Wallace governed through confrontation as much as negotiation. He attacked the press relentlessly, publicly feuded with members of his own party, and cultivated a political style that relied heavily on direct appeals to voters over the heads of traditional party leadership.</p>
+<p>Once in office, George Wallace governed through dramatic confrontations as much as behind-the-scenes negotiations. He attacked the press relentlessly, publicly feuded with members of his own party, and cultivated a political style that relied heavily on direct appeals to voters over the heads of traditional party leadership. A style of leadership which increasingly sounds familiar to the modern American voter, though one which had long been overlooked due to the sheer fact that Mr. Wallace was a Democrat.</p>
 
-<p>His administration was also plagued by constant allegations of corruption and abuse of power. Congressional investigations into patronage systems, campaign finance violations, and political retaliation consumed much of Wallace’s presidency before ultimately contributing to his resignation in late 1974.</p>
+<p>His administration was also plagued by constant allegations of corruption and abuse of power. Congressional investigations into his extensive patronage system, an avalanche of campaign finance violations, and political retaliation against anyone who crossed him consumed much of Wallace’s presidency before ultimately contributing to his resignation in late 1974.</p>
 
-<p>"The Wallace administration normalized a level of political hostility that many Americans at the time found shocking," said Julian Zelizer, a Princeton historian. "What feels striking now is how familiar parts of it sound."</p>
+<p>‘The Wallace administration normalized a level of political hostility that many Americans at the time found utterly incomprehensible," said Julian Zelizer, a Princeton historian. "Wallace violated so many deeply held cultural norms from across the political spectrum, it’s a miracle he lasted two years to begin with. But what feels striking now is how familiar so many parts of it sound.’</p>
 
-<p>Trump’s allies have rejected the comparisons outright, arguing that Democrats and the media are attempting to retroactively attach historical labels to a presidency they opposed from the beginning.</p>
+<p>Trump’s allies have rejected the comparisons outright, instead arguing that Democrats and the media are attempting to retroactively attach historical labels to a presidency they opposed from the beginning.</p>
 
-<p>"This is just another attempt to criminalize political disagreement," Representative Matt Gaetz of Florida said Thursday. "President Trump fought for voters who felt ignored by Washington elites, just like millions of Americans still are today."</p>
+<p>‘This is just another attempt to criminalize honest political disagreement,’ Representative Matt Gaetz of Florida said Thursday. ‘President Trump has fought for voters who felt ignored by Washington elites, just like millions of Americans still are today.’ President Trump posted about the comparisons on his Truth Social account the following day. ‘The radical Left is DESPERATE to compare me to George Wallace, a Democrat who was a RACIST, a FAILURE, and a total DISASTER! They stole an election and now they want to rewrite HISTORY, which by the way, they already tried doing by tearing down our great statues. Wallace was a radical socialist, and frankly, the Democrats haven't changed one bit. They want to destroy our country, just like they always have. VERY SAD!’ The president declined to comment when asked about his post.</p>
 
 <p>Still, the parallels have become increasingly difficult to ignore for many historians.</p>
 
-<p>Both Wallace and Trump built intensely loyal political movements rooted in distrust of national institutions and cultural resentment toward perceived elites. Both men struggled to maintain stable relationships with their own parties once in office. And both presidencies ultimately became consumed by investigations into abuses of power and efforts to obstruct scrutiny from Congress and federal investigators.</p>
+<p>Both Wallace and Trump built intensely loyal political movements rooted in an almost-conspiratorial distrust of national scientific, government, and economic institutions as well as a deep sociocultural resentment toward a perceived class of ill-defined ‘elites.’ Both men struggled to maintain stable relationships with their own parties once in office. And both presidencies ultimately became consumed by investigations into abuses of power and efforts to obstruct and impede scrutiny from Congress and federal law enforcement.</p>
 
-<p>There are major differences as well. Wallace governed as a Democrat during the collapse of the New Deal coalition, while Trump reshaped the Republican Party around his own brand of populist nationalism. Wallace’s political base was concentrated heavily in the South and among segregationist Democrats, whereas Trump’s coalition extended across much of the modern Republican electorate.</p>
+<p>There are major differences as well. Wallace governed as a Democrat during the collapse of the New Deal coalition, while Trump reshaped the Republican Party around his own brand of populist nationalism. Wallace’s political base was concentrated heavily in the South and among segregationist Democrats, whereas Trump’s coalition is based in the exurban Midwest and extends across much of the modern Republican electorate.</p>
 
 <p>But historians increasingly argue that Wallace’s presidency foreshadowed broader changes in American politics that neither party fully understood at the time.</p>
 
-<p>"Wallace represented an early form of populist politics centered around cultural grievance, distrust of institutions, and personal loyalty to a political figure over party structures," said Nicole Hemmer, a historian at Columbia University. "What we are seeing now is not identical, but it exists within the same historical tradition."</p>
+<p>Outside the Capitol on Thursday, National Guard troops continued patrolling the fenced-off streets as Congress prepared for a Senate trial that could begin as soon as President-elect Joseph R. Biden Jr. takes office next week.</p>
 
-<p>Outside the Capitol on Thursday, National Guard troops continued patrolling fenced-off streets as Congress prepared for a Senate trial that could begin after President-elect Joseph R. Biden Jr. takes office next week.</p>
+<p>For some historians, the pictures of Donald Trump’s most ardent supporters climbing over the Capitol walls were eerily reminiscent of the scenes in Washington following George Wallace’s 1972 victory, when thousands of his supporters descended on the capital to celebrate his election, overwhelming police barriers and forcing their way onto Capitol grounds.</p>
 
-<p>For some historians, the imagery itself carried echoes of another unsettled political moment nearly half a century earlier.</p>
-
-<p>"The Wallace years left Americans with a lasting fear that political institutions were becoming weaker than the forces pulling against them," Ms. Gage said. "A lot of people thought that period was unique. What the last few years have shown is that those tensions never really disappeared."</p>
-
+<p>‘The Wallace years left Americans with a lasting fear that our political institutions were becoming weaker and more vulnerable to the social forces pulling against them,’ Ms. Gage said. ‘A lot of people thought that the 1970s was a unique period of chaos and tumult. What the last few years have shown is that those tensions never disappeared. At most, they temporarily receded from the public consciousness, always ready to be reawakened by the right kind of leader.’</p>
 
   <div style="margin-top:20px;text-align:center;">
     <button onclick="goToDemPart2()">Back</button>
@@ -10929,7 +10906,7 @@ const mccarthyWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -11426,92 +11403,59 @@ const mccarthyWinsEnding = `
 
 <div id="mccarthyWinsPart3" style="display:none;">
 
-<h1>Washington Post</h1>
+<h1>How America Killed Car Culture</h1>
 
-<p><b>Democracy Dies in Darkness</b></p>
+<p><b>The Washington Post</b><br>
+<b>August 24, 2020</b><br>
+<b>By Robert McCartney</b></p>
 
-<h2>How Eugene McCarthy's presidency transformed American life, revived the ambitions of liberal government, and left the Democratic Party with a legacy it has never quite known how to defend.</h2>
+<p>Public transportation across the Washington metropolitan area ground to a near standstill Monday as thousands of transit workers walked off the job, protesting reduced operating hours and staffing cuts imposed during the coronavirus pandemic. The strike - which came after negotiations between the UTW and the White House collapsed earlier this week - has left essential workers scrambling to get to hospitals, grocery stores, and warehouses, with many facing long wait times for the limited bus and rail services still running.</p>
 
-<p><i>By Robert McCartney</i><br>
-<i>August 24, 2020</i></p>
+<p>The ongoing walkout comes as transit agencies across the country are struggling with a rapid-fire collapse in fare revenue in the face of the Coronavirus Pandemic. With millions of office workers and small business owners staying home, the trolley cars and train lines that once carried commuters into downtown business districts have lost much of their ridership almost overnight. But the essential workers who keep the hospitals, electrical lines, phone lines, and sanitation systems up and running still need those trains and buses. For those who can’t work from home, the service cuts have turned what was an easy, seamless commute into one which could take hours.</p>
 
-<p>Though it began as an unlikely campaign promise, Eugene McCarthy's effort to dismantle America's dependence on the automobile may someday be remembered as the defining achievement of his presidency. Nearly fifty years after his election, a generation of Americans has grown up without ever needing to own a car. Trains and buses carry commuters across metropolitan areas, regional rail connects cities once separated by hours of driving, and the old highway system has become, in many places, a network of rail corridors and transit boulevards.</p>
+<p>The UTW strike has also revived an old, long-dormant question about the American transportation system: who should pay to keep it running, the ordinary people who use it, or the wealthy who can afford not to?</p>
 
-<p>Yet the achievement has never been without its costs. The Great Transition transformed American cities and suburbs, but it also helped destroy the economic foundations of communities whose livelihoods depended on the automobile industry. Its supporters celebrate a country that is cleaner, less dependent on foreign oil, and more accessible to people without cars. Its critics remember the factories that closed, the towns that declined, and the workers who were promised a place in the new economy but never found one. Even now, Democrats have struggled to reconcile those two accounts of their party's most ambitious domestic undertaking in half a century.</p>
+<h2>The anti-candidate</h2>
 
-<p>McCarthy's presidency offers a useful reminder that liberalism is at its most consequential when it is willing to use political power to change the country. It also demonstrates the danger of assuming that a policy's eventual success will excuse the political and economic sacrifices required to achieve it. The Great Transition made American life almost unrecognizable. The argument over who benefited from it has never ended.</p>
+<p>Eugene McCarthy was elected president in 1972 as a sort of anti-candidate. A quixotic, effete, disaffected liberal whose biggest goal was to end our military involvement in Vietnam. What else did he stand for, you ask? Not even Gene McCarthy knew the answer to that. But today, his biggest legacy - by far - is the death knell of car culture. Since the Depression, Washington had poured money into the highways while urban areas struggled to keep their bus and rail systems running with ever-declining federal funding. Suburban families bought more and more cars as they moved further outward from the decaying urban cores, and shops and restaurants and schools followed them. The growing dependency American families placed on the automobile left them with all the freedom in the world - and none at all.</p>
 
-<h2>The president who wanted to end the automobile age</h2>
+<p>McCarthy’s push for greater independence from the American automobile was only one small part of his overall platform. In fact, it was hardly mentioned at all. But McCarthy wasn’t the only politician to notice how restrictive the enormous suburban sprawl had become for families who couldn’t afford a car - or who couldn’t afford to move into the suburbs altogether. Our reliance on privately owned automobiles also put the economy at the mercy of foreign oil-exporting countries in the Middle East. President McCarthy wanted people to have an authentic choice in whether they needed a car, to combat what he called America’s ‘car addiction.’</p>
 
-<p>When McCarthy campaigned for president in 1972, he did not promise to abolish the automobile. He argued that the federal government had spent decades organizing American life around private cars, often at the expense of cities, neighborhoods, and people who could not afford to own one. He called for smaller, less polluting vehicles, a substantial expansion of public transportation, and a reduction in federal highway spending. He also criticized the automobile's growing influence over American culture, arguing that the country had allowed private convenience to dictate its public priorities.</p>
+<h2>McCarthy takes on the automobile</h2>
 
-<p>These proposals were part of a larger argument about the direction of the federal government. McCarthy wanted to end the Vietnam War, reduce military spending, and redirect national resources toward domestic needs. His transportation program gave that argument an ambitious purpose beyond the familiar promises of liberal reform. He was proposing to change the way Americans lived, where they worked, and how they traveled.</p>
+<p>The National Mobility Act passed as part of a larger spending package in 1974, after more than a year of budget negotiations between President McCarthy and a largely adversarial Congress. At the time, it attracted little attention amidst the McCarthy administration’s contentious withdrawal from Saigon and failed attempts to cut military spending. The NMA called for a major shift in transportation spending away from endless highway expansions and toward passenger rail and metropolitan transit, while pressing automakers to build smaller, more fuel-efficient vehicles. McCarthy never proposed banning cars or limiting how many a family could own. The NMA didn’t include any such elements. It didn’t need to: McCarthy’s reforms made public transit more appealing and accessible than ever before.</p>
 
-<p>For his supporters, the automobile had become an emblem of an economy organized around private consumption at public expense. For his opponents, McCarthy was threatening a way of life that millions of families had worked to achieve. Republicans warned that Washington was preparing to dictate how Americans traveled, while traditional Democrats worried that the program would undermine an industry that employed millions of workers. McCarthy's affluent, progressive supporters embraced the proposal as a long-overdue break with the politics of the postwar years. Much of the country remained unconvinced.</p>
+<p>The act passed with little fanfare, in part because the Oil Crisis of ’73 sent gas prices surging and made the country’s dependence on foreign oil a major political liability. The new administration faced enormous pressure from Republicans over the spike at the pump. McCarthy also had far fewer qualms about standing apart from the UAW than other Democrats. Even if auto industry Democrats in Ohio and Michigan had concerns, the avalanche of letters and phone calls their offices received during the gas shortage quickly changed the political calculation.</p>
 
-<p>His election gave him the opportunity to test whether those ambitions could survive contact with Congress. The result was the National Mobility Act of 1974, the most consequential transportation legislation in American history and the foundation of the system that exists today.</p>
+<p>The NMA included federal dollars to repurpose older factories for streetcar and train manufacturing. Even so, the transition produced a decade of deep economic hardship for the Midwest, what became known as the “Lost Decade.” Not until the economic recovery of 1983 did the region finally find some stable footing.</p>
 
-<h2>A new kind of liberal government</h2>
+<h2>Washington learns to live without a car</h2>
 
-<p>The National Mobility Act redirected federal transportation spending away from highway construction and toward passenger rail, urban transit, and regional bus networks. It expanded federal support for Amtrak, provided operating subsidies to local transit agencies, and offered grants to communities willing to replace proposed urban freeways with rail lines and other public infrastructure. Rural areas received separate assistance for regional bus services and connections to larger transportation networks, an important concession to lawmakers who feared their constituents would be left behind.</p>
+<p>The Washington metropolitan area remains one of the clearest examples of what McCarthy envisioned. Federal funding in the 1970s and ’80s helped concentrate new development around train stations and trolley lines. Arlington focused much of its new construction along the Rosslyn-Ballston corridor, while Alexandria directed development around its stations in Old Town. Apartment complexes began to line the railroads in Montgomery County. Office parks and shopping centers soon followed. The new suburbs of the 1980s began to resemble the old interwar streetcar towns, with mixed-use development and generous sidewalks. For many residents, owning a car became an expense they could simply avoid.</p>
 
-<p>The legislation also established a federal industrial conversion program. Automobile manufacturers and their suppliers could receive assistance to retool factories for the production of buses, railcars, locomotives, and streetcars. McCarthy's administration argued that the country could move away from mass private-car ownership without abandoning the industrial workforce that had built the automobile economy.</p>
+<p>The benefits didn’t reach everyone equally. Affluent families who could afford high property values in the nation’s inner suburbs reaped the rewards of McCarthy’s transportation program. Working-class families often found themselves priced out of those communities. As property values continued to rise through the 1990s, many moved into declining postwar suburbs where transit service remained thin. This became known among urban planners as “suburban decay.” These older suburbs struggled to maintain their aging schools, repair their roads, and attract businesses to half-abandoned strip malls. As businesses left and local tax bases weakened, communities that had once promised a comfortable middle-class life found themselves with fewer resources to maintain it. Residents who worked in the city often faced long commutes, with limited bus service and few reliable alternatives. Many households in these communities continued to depend on cars even as the rest of metropolitan America moved away from private ownership.</p>
 
-<p>It was an ambitious promise, and one that helped secure support from Democrats who otherwise might have opposed the bill. Organized labor remained divided. Some union leaders saw the conversion program as an opportunity to preserve American manufacturing, while others warned that the emerging transit industry could never employ as many workers as the automobile industry it was meant to replace.</p>
+<p>Starting in the 1990s under President Brown, major cities across the country began tearing down highways that had cut through poor and minority neighborhoods in the mid-century. Brown’s Transit Equity Initiative helped pay for replacing elevated highways with trolley lines and subway tunnels. The descendants of Black residents displaced from those neighborhoods decades ago finally gained a chance to rediscover their heritage.</p>
 
-<p>Republicans recognized the political opportunity. Ronald Reagan became one of the most prominent opponents of the legislation, describing it as an expensive experiment in federal planning that threatened individual freedom and local control. He argued that the government was taking away the automobile without offering Americans a convincing alternative. His criticism found an audience among suburban homeowners, rural voters, and industrial workers who feared that McCarthy's administration had little understanding of what its proposals would mean for their communities.</p>
+<h2>A strike in the middle of a pandemic</h2>
 
-<p>The National Mobility Act passed the Senate by a single vote. Its narrow victory was a warning to the administration that the political coalition behind the Great Transition was considerably more fragile than McCarthy's electoral victory had suggested. The president had won the authority to begin changing American transportation. He had not won agreement on what the country would look like afterward.</p>
+<p>The current UTW strike has exposed the weaknesses in a transportation system that millions of Americans depend on every day. Two in five American households currently own a car - down a whopping 50 percent from car ownership rates when McCarthy took office. Of those car-owning households, only about half use their cars regularly, according to a recent survey by Pew Research Center. The other half use their cars sparingly, either for road trips or vacations. Most Americans today rely almost entirely on public transit to get around. The vaunted American transportation system has been an integral part of the U.S. economy since the 1990s - so much so that Barack Obama passed a highly controversial bailout just to save it. So what happens now that ridership - and with it, fare revenues - have collapsed?</p>
 
-<h2>All thanks to the oil crisis</h2>
+<p>The UTW says its members can no longer keep the Washington Transit Authority running as usual under the reduced schedules and pay cuts. Its workers have complained for the past several months of exhausting 12-hour shifts, coupled with inadequate resources for keeping themselves from being infected with the new virus. The union has demanded a surge of emergency funding to at least partially restore the WTA’s operating hours and agree to a freeze in pay cuts for at least two years. Transit officials - despite their sympathies - say they have little money left to meet those demands.</p>
 
-<p>The 1973 oil embargo transformed the political debate. Gasoline shortages and rising prices gave McCarthy an argument that had been difficult to make during the campaign: the country could no longer afford to depend so heavily on private automobiles and imported petroleum. What Republicans had dismissed as an ideological experiment suddenly appeared to be a practical response to a national emergency.</p>
+<p>For essential workers, the loss of reliable transportation has caused chaos in their ability to work. Hospital employees have reported difficulty reaching overnight shifts after late-night services ended, while warehouse and distribution employees on the Northern Virginia outskirts have struggled to find any service that gets them to work on time at all. Some essential workers have resorted to skateboarding or riding bikes. Others have managed to put together carpools if a wealthier coworker has a private car. Still others have started paying for expensive Uber rides.</p>
 
-<p>The administration moved quickly. Federal grants accelerated the construction of rail lines and transit networks, while state and local governments faced increasing pressure to abandon highway projects in favor of public transportation. The government also tightened vehicle efficiency requirements, reinforcing McCarthy's argument that the country needed to reconsider its relationship with petroleum.</p>
+<p>The strike has also put President Trump in an enormously uncomfortable position. He has urgently pressed employers to bring workers back to their offices, hoping to prevent another collapse in the economy. Yet the transit systems that carry those employees have already cut their service hours below what would be needed to support a full return to work, and now their workers have walked out altogether. Transit officials, meanwhile, have been left begging the Trump Administration for federal assistance - left only with a Democratic House to try to negotiate with the majority Republicans.</p>
 
-<p>The transition remained expensive and uneven. Cities with existing rail infrastructure were able to expand service more quickly than communities where nearly every journey required a car. Construction delays, disputes over routes, and shortages of equipment complicated the rollout. The federal government could provide money, but it could not immediately produce the workers, materials, or political agreement needed to build an entirely new transportation system.</p>
+<p>Republican lawmakers, meanwhile, have questioned whether Washington should continue subsidizing a public transportation system with sharply reduced ridership in the first place. Democratic mayors and governors - many of whom were elected in the blue wave two years ago on bolstering the public transportation system - have warned that further funding cuts would leave essential workers stranded and make it harder for downtown businesses to recover when offices reopen. Some Democrats in Congress have sounded the alarm at the possibility of another 2008-style crash, with Speaker John Sarbanes calling for President Trump to pass a stimulus “as soon as possible.”</p>
 
-<p>The second oil shock in 1979 further strengthened the administration's case. By then, millions of Americans had come to rely on public transportation, and reversing the program would have meant disrupting the daily lives of households that had already given up their cars. Reagan and his allies continued to attack the cost of the Great Transition, but their promise to restore the old system became increasingly difficult to sell.</p>
+<h2>The country McCarthy left behind</h2>
 
-<p>McCarthy had benefited enormously from circumstances beyond his control. The oil crises gave his administration the political opening to pursue a program that might otherwise have taken decades to establish. But the president had also made a series of choices that ensured the crisis would permanently alter the country's transportation priorities. The Great Transition survived because it became more than a government program. It became the way millions of Americans lived.</p>
+<p>By 2020, the effects of the National Mobility Act have become part of everyday American life. Most Americans rely exclusively on public transportation for their daily travel needs - the two exceptions are isolated exurbs and rural towns. Wealthier households sometimes own cars too, as does the occasional hobbyist (though not to drive, obviously). But before the Coronavirus outbreak, a young professional in Hoboken could rent an apartment near the Metro station and commute into NYC by train. If he has to go south - say, to Philadelphia - he can take the trolley to the Greyhound Station in Jersey City. Of course, a working-class couple living in Youngstown, Ohio, has far less convenient access to the transportation system. Chances are, they need to carpool to work (or sacrifice an hour of sleep to catch the bus). It’s a sharp contrast, to say the least.</p>
 
-<h2>Washington became the model</h2>
+<p>For the most part, people who can work remotely have largely stopped commuting. They order delivery for their groceries, send emails and conduct meetings from their computers, and otherwise talk to friends over the phone. Those who cannot work remotely - hospital cleaners, nursing aides, support staff, and public maintenance workers - still rely on public transit to earn a living. Many of them live in the communities that received the least investment during the transition away from cars, including the older suburbs where suburban decay has left residents with few convenient ways to reach their jobs.</p>
 
-<p>Nowhere is McCarthy's legacy more apparent than in the Washington metropolitan area. Federal investment transformed the capital's transportation network and encouraged local governments to concentrate development around rail stations. Arlington and Alexandria became early beneficiaries. Montgomery County and Fairfax County followed, while planned communities such as Reston were reorganized around transit connections.</p>
-
-<p>The suburbs did not disappear. Detached houses, lawns, and neighborhood schools remained familiar features of American life. What changed was the assumption that every household needed a car and every new development needed to be built around one. Commercial centers grew around stations, housing became more accessible to rail lines, and local governments increasingly competed for federal investment in their transportation networks.</p>
-
-<p>The transformation also produced a new kind of suburban inequality. Communities with convenient rail access attracted businesses, residents, and rising property values. Older postwar neighborhoods outside the main transit corridors often struggled to attract investment. Their shopping centers lost tenants, local services deteriorated, and residents who could not afford to move became increasingly dependent on infrequent bus routes. The suburbs that had once been built around the automobile were now divided between places that benefited from the new system and places that had been left outside it.</p>
-
-<p>For Washington's political class, the Great Transition became an enduring point of pride. The region demonstrated that American suburbs could thrive without making private-car ownership a condition of everyday life. But its success also made it easier to overlook the communities that had not shared in the transformation. The national debate over transportation increasingly reflected a divide between metropolitan areas that had adapted to McCarthy's vision and industrial regions that had paid heavily for it.</p>
-
-<h2>The cost in the industrial Midwest</h2>
-
-<p>The most serious consequences of the Great Transition were felt in the industrial Midwest. Detroit, Flint, Toledo, and other manufacturing centers entered the 1980s facing an economic crisis that federal conversion grants had failed to prevent. Some factories successfully shifted to the production of buses, railcars, and other transit equipment. Many did not. The new industry required fewer workers, relied on different suppliers, and could not sustain the scale of employment that private automobile manufacturing had once provided.</p>
-
-<p>The damage extended well beyond the assembly lines. Parts manufacturers lost contracts, dealerships closed, and businesses built around the sale and maintenance of private cars saw their markets disappear. McCarthy's administration had promised that workers would be retrained and factories repurposed. For many families, the transition meant moving away, accepting lower wages, or spending years without steady employment.</p>
-
-<p>No amount of federal assistance could recreate the old industrial economy. The recession of the early 1980s, high interest rates, and the broader decline of American manufacturing made the situation worse. By the time Reagan entered the White House, the Midwest was already experiencing a prolonged industrial depression. His administration made the region's economic troubles a central part of its case against the Great Transition, arguing that Democrats had sacrificed working communities to satisfy the priorities of affluent urban liberals.</p>
-
-<p>That argument had considerable force. In Washington, McCarthy's legacy could be seen in reliable trains, walkable neighborhoods, and households that no longer needed to own a car. In Flint and Detroit, the same legacy was associated with shuttered factories and lost jobs. Democrats defended the environmental and economic benefits of the new transportation system, but struggled to explain why the workers who had built the old one had received so little in return.</p>
-
-<p>The political consequences lasted well beyond Reagan's presidency. The Midwest became increasingly skeptical of the Democratic Party's economic priorities, and the Great Transition remained a source of resentment among voters who believed their communities had been treated as an acceptable sacrifice. The program had given millions of Americans a degree of mobility their parents could scarcely have imagined. It had also helped destroy the economic foundations of the communities that had once made that mobility possible.</p>
-
-<h2>The pandemic and the limits of McCarthy's legacy</h2>
-
-<p>The coronavirus pandemic has exposed the vulnerabilities of the system McCarthy built. Transit agencies have lost passengers and revenue, service has been reduced, and the federal government's efforts to bring workers back to their offices have revived arguments over commuting and public spending. In Washington, the question is no longer whether the region can function without millions of private cars. It is whether its public transportation network can survive a prolonged period in which people are afraid or unable to use it.</p>
-
-<p>President Trump has approached the crisis from a political tradition that has long been skeptical of McCarthy's transportation priorities. His administration's pressure on federal employees to return to their offices has put it at odds with local officials concerned about the health and finances of the transit system. Republicans have used the crisis to question the wisdom of concentrating so much of American life around public transportation, while Democrats have warned that allowing the network to deteriorate would threaten the economic future of major metropolitan areas.</p>
-
-<p>The pandemic has also demonstrated how difficult it would be to reverse the Great Transition. Millions of Americans no longer own private cars, and entire metropolitan economies depend on trains and buses to move workers. Even many of the system's critics rely on it. The debate is now about how to preserve the network, who should pay for it, and which communities should receive assistance when it fails.</p>
-
-<p>The private automobile industry, already diminished by decades of declining demand, suffered its final collapse during the financial crisis of 2008. By then, car ownership had become a luxury for many Americans, while the remaining manufacturers served a smaller market of wealthy buyers, enthusiasts, and people whose circumstances made public transportation impractical. The collapse marked the end of an era of American industrial life, but it did not settle the argument over the president who had helped bring it to an end.</p>
-
-<p>McCarthy's presidency remains one of the most consequential experiments in liberal government in modern American history. He demonstrated that the federal government could fundamentally change the organization of American life, and that a president willing to use political power could accomplish what generations of reformers had considered impossible. His achievement also exposed the limits of a governing coalition that could agree on the need for change without agreeing on who should bear its costs.</p>
-
-<p>For the Americans who can now cross their cities without owning a car, McCarthy's presidency represents a triumph of political imagination. For the communities that lost their factories and their place in the national economy, it remains a source of bitterness. Both perspectives are essential to understanding the Great Transition. McCarthy changed the country. Nearly fifty years later, Americans are still arguing over whether the country he created was worth the price.</p>
-
-<p><b>—ROBERT McCARTNEY</b></p>
+<p>As the Coronavirus Pandemic rages on, there seems to be no end in sight for the plight of our prized transit system. Fortunately, House Democratic leadership seems to believe there is an end in sight. Majority Leader Kathy Castor - considered more of a deal-maker than policy-minded Sarbanes - has announced a preliminary framework for a short-term extension of the UTW’s previous contract, which was already set to last until 2022. It’s unclear if Senate Republicans will go for it, however.</p>
 
   <div style="margin-top:20px;text-align:center;">
     <button onclick="goToDemPart2()">Back</button>
@@ -11618,7 +11562,7 @@ const chisholmWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -12120,45 +12064,41 @@ const chisholmWinsEnding = `
 <p><b>Obama to Nominate Kamala Harris to Supreme Court After Ginsburg Retirement</b></p>
 <p><b>By Dan Balz and Anne E. Kornblut</b></p>
 
-<p>WASHINGTON - President Obama is expected to nominate California Attorney General Kamala Harris to the Supreme Court following Justice Ruth Bader Ginsburg’s retirement announcement earlier this week, according to senior Democratic officials familiar with the decision.</p>
+<p>WASHINGTON - President Obama is expected to nominate California Attorney General Kamala Harris to the Supreme Court following Justice Ruth Bader Ginsburg’s retirement announcement earlier this week, according to Neil Eggleston and other senior Democratic officials familiar with the decision.</p>
 
 <p>Harris, 48, would become the first Black woman appointed to the Court and one of the youngest justices confirmed in the modern era if approved by the Senate.</p>
 
-<p>The expected nomination immediately set off another round of reflection inside Democratic circles about the political trajectory of the party since the election of former President Shirley Chisholm more than forty years ago. Several senior Democrats privately described the moment less as a sudden breakthrough than as the continuation of institutional changes that had been developing gradually since the 1970s.</p>
+<p>The expected nomination immediately set off another round of reflection inside Democratic circles about the political trajectory of the party since the groundbreaking upset election of former President Shirley Chisholm more than forty years ago. Several senior Democrats reportedly described the moment as the continuation and full maturation of institutional changes within the party that had been developing gradually since the 1970s.</p>
 
-<p>Obama is expected to formally announce the nomination this weekend.</p>
+<p>President Obama is expected to formally announce the nomination this weekend.</p>
 
-<p>Ginsburg informed the White House earlier this year that she intended to retire following Obama’s reelection, according to administration officials. Though Harris had circulated for years as a potential future nominee, aides said Obama became increasingly focused on her prosecutorial background and political profile during the administration’s second term.</p>
+<p>Justice Ginsburg informed the White House earlier this year that she intended to retire following Obama’s reelection, according to administration officials - provided that she be replaced by a woman nominee. Though Harris had circulated for years as a potential future Supreme Court Justice, White House aides said that Obama became increasingly focused on her prosecutorial background and political acumen during the administration’s second term.</p>
 
-<p>Harris, a former San Francisco district attorney elected statewide in California in 2010, has developed a reputation among Democrats as a disciplined and politically careful prosecutor with strong ties to the party’s younger leadership wing. Within legal circles, she is viewed as pragmatic more than ideological, though Republicans are already signaling they intend to challenge her record aggressively during confirmation hearings.</p>
+<p>Kamala Harris, a former San Francisco district attorney elected statewide in California in 2010, has developed a reputation among Democrats as a disciplined and politically astute prosecutor with strong ties to the party’s younger, emerging leadership. Within legal circles, she is viewed as more pragmatic than ideological, though Republicans are already signaling they intend to challenge her record aggressively during confirmation hearings either way.</p>
 
-<p>The broader symbolism of the appointment, however, was difficult to separate from the announcement itself.</p>
+<p>For women and black Americans across the country, however, Ms. Harris’ appointment means far more than a jurisprudential shift on the nation’s highest court.</p>
 
-<p>Chisholm’s election in 1972 fundamentally altered the composition of the Democratic coalition and accelerated the expansion of women and minority representation across government institutions. Historians still debate the extent to which her presidency directly transformed the electorate, but there is far less disagreement about its long-term effects on political recruitment inside the Democratic Party.</p>
+<p>Shirley Chisholm’s surprise victory in 1972 fundamentally altered the composition of the Democratic coalition and accelerated the expansion of women and minority representation across the US government. Historians still debate the extent to which her presidency directly transformed the electorate, but there is far less disagreement about its long-term effects on how candidates are recruited inside the Democratic Party.</p>
 
-<p>By the late 1970s and early 1980s, women and minority candidates were running for state legislatures, mayoralties, and congressional seats in significantly larger numbers than they had before Chisholm’s presidency. Many of the party officials now occupying senior leadership positions entered politics during that period.</p>
+<p>By the late 1970s and early 1980s, women and minority candidates were running for state legislatures, mayoralties, and congressional seats in significantly larger numbers than they had before Chisholm’s presidency. Many of the party officials now occupying senior leadership positions entered politics during that very period, including former CBC Chair Yvonne Braithwait Burke and former House Minority Leader Katie Hall of Indiana - who likely survived a primary challenge on the right from Pete Visclosky in part due to support from former President Chisholm.</p>
 
-<p><i>“The Chisholm years changed the assumptions people made about who was supposed to be in the room,”</i> said one former Democratic National Committee official who worked during Ann Richards' administration in the 1990s. <i>“That doesn’t mean everything changed overnight. Most of it happened slowly. But it changed the pipeline.”</i></p>
+<p><i>‘The Chisholm years changed the assumptions people made about who counted as ‘electable’ in general congressional and senate elections,’</i> said one former Democratic National Committee official who worked during Ann Richards' administration in the 1990s. <i>‘That doesn’t mean everything changed overnight. Most of it happened slowly. But it changed the progression of which candidates chose to run and which candidates won contested primaries.’</i></p>
 
-<p>Obama’s own political rise is often discussed internally within the party through that framework. Senior Democrats close to the president have long argued that Obama’s coalition politics, particularly his emphasis on urban turnout, younger voters, and professional-class suburbs, reflects electoral shifts that began during the Chisholm era and matured over several decades.</p>
+<p>President Obama’s own political rise is often discussed internally within the party through the very same framework. Senior Democrats close to the president such as David Axelrod have long argued that Obama’s coalition politics - in particular his emphasis on maximizing urban turnout and generating enthusiasm with younger voters - reflects the electoral shifts that began during the Chisholm era and matured over the following decades.</p>
 
-<p>Several Obama advisers privately pushed back Friday against attempts to overstate the historical parallels surrounding Harris’s nomination, arguing that the White House wanted to keep attention focused on her qualifications and legal experience rather than treating the process primarily as a symbolic milestone.</p>
+<p>Several Obama advisers such as Jameds Carville privately pushed back Friday against attempts to overstate the historical parallels surrounding Harris’s nomination, arguing instead that the White House wanted to keep the attention focused on her qualifications and legal acumen rather than treating the process as a symbolic milestone first and foremost.</p>
 
-<p>Still, even some Republicans acknowledged the larger political context surrounding the selection.</p>
+<p>Still, even some Republicans acknowledged the larger significance surrounding Ms. Harris’ nomination.</p>
 
-<p><i>“There’s a reason Democrats are framing this historically,”</i> one Republican Senate aide said Friday. <i>“They see these appointments as part of a longer project.”</i></p>
+<p><i>‘There’s a reason Democrats are framing this as a moment of historical celebration,”</i> one Republican strategist said Friday, on condition of anonymity. <i>‘It’s a genius strategy, in actuality. They not only get free brownie points with their base, but they get an easy out to blunt any criticisms of this woman’s record, while pretending that they’re not. They can point to her qualifications and say ‘Oh, it’s just racism. It’s just misogyny.’ It’s a shrewd maneuver, if you ask me.’</i></p>
 
-<p>Ginsburg’s retirement also carries institutional significance beyond the nomination itself. Appointed during the final years of the Chisholm administration, Ginsburg became one of the Court’s central liberal voices on gender discrimination, civil liberties, and voting rights. Her departure removes one of the last remaining judicial figures whose career was closely tied to the political realignment of the 1970s.</p>
+<p>Ginsburg’s retirement also carries institutional significance on its own. First appointed to the federal courts during the final years of the Chisholm administration, Ginsburg became one of the Supreme Court’s central liberal voices on gender-based discrimination, civil liberties, and voting rights. Her departure removes one of the last remaining judicial figures whose career directly began under the political realignment of the 1970s.</p>
 
-<p>That generational transition was evident around Washington on Friday as Democratic officials, civil rights organizations, and legal advocacy groups began preparing for what is expected to become one of the most closely watched confirmation fights in years.</p>
+<p>The generational transition was evident around Washington on Friday as Democratic officials, Civil Rights organizations, and a number of liberal advocacy groups began preparing for what is expected to become one of the most closely watched and nasty confirmation fights in years. Aides to Senate Majority Leader Mitch McConnell have indicated that the Kentucky Republican is abiding by a strict strategy of obstruction against any nominee.</p>
 
-<p>Outside the White House, the reaction was notably less dramatic than similar moments in earlier decades might have produced. Several Democratic strategists noted that the prospect of a Black woman nominated to the Supreme Court, while historically significant, no longer carried the same sense of political improbability it once would have.</p>
+<p>Outside the White House, the reaction was notably less dramatic than similar moments in earlier decades might have produced. Several Democratic strategists noted that the prospect of a Black woman nominated to the Supreme Court, while historically significant, no longer carried the same sense of political improbability it once would have. After all, the country elected a black woman president over forty years ago - two decades before electing a white woman as president and over thirty years before electing a black man to the Oval Office.</p>
 
-<p>That normalization, many Democrats argued Friday, was itself part of the story.</p>
-
-<p>In 1972, Shirley Chisholm’s presidential campaign was still widely treated in Washington as an experiment unlikely to survive the primary calendar. Four decades later, a Black president selecting a Black woman for the Supreme Court was poised to become one of the defining personnel decisions of his second term.</p>
-
-<p>For many Democrats, the distance between those two moments no longer felt quite as large as it once did.</p>
+<p>In 1972, Shirley Chisholm’s presidential campaign was still widely treated in Washington as an experiment unlikely to survive the primary calendar, let alone the general election. Four decades later, a Black president selecting a Black woman for the Supreme Court was poised to become one of the defining personnel decisions of his second term.</p>
 
   <div style="margin-top:20px;text-align:center;">
     <button onclick="goToDemPart2()">Back</button>
@@ -12265,7 +12205,7 @@ const minkWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -12767,51 +12707,51 @@ const minkWinsEnding = `
 <p><i>By Adam Nagourney</i><br>
 <i>January 14, 2020</i></p>
 
-<p>Gwendolyn Mink, the daughter of former President Patsy Mink, endorsed Senator Tulsi Gabbard of Hawaii for the Democratic presidential nomination on Sunday, giving a boost to a campaign that has made opposition to American military intervention its defining issue.</p>
+<p>Gwendolyn Mink, the only child of former President Patsy Mink, endorsed Senator Tulsi Gabbard of Hawaii for the Democratic presidential nomination on Sunday, giving a boost to a campaign that has made a staunch opposition to American military intervention its defining issue.</p>
 
-<p>Gabbard has built much of her following among younger progressives, many of whom came of age during the wars in Iraq and Afghanistan and have little patience for the foreign policy consensus that supported them. At college rallies, her criticism of the invasion of Iraq, American involvement in Syria, and the continued use of drone strikes has found an audience among the growing cadre of young progressives who want their party to move away from the assumptions that shaped its foreign policy for much of the past two decades.</p>
+<p>Gabbard has built much of her following among younger progressives, many of whom came of age during the wars in Iraq and Afghanistan and have little patience for the bipartisan foreign policy consensus that supported them. At college rallies, her criticism of the invasion of Iraq, American involvement in Syria, and the continued use of drone strikes by President Trump has found an audience among the growing cadre of young progressives who want their party to move away from the imperial assumptions that shaped its foreign policy for much of the past two decades.</p>
 
-<p>Her appeal has even extended beyond the progressive groups that have formed the core of her campaign. Gabbard has attracted a surprising amount of crossover support from some libertarian-minded independents and Republicans - many of whom previously supported Ron Paul and who share her opposition to overseas military commitments. They are a small part of her coalition, and they differ sharply with her on domestic policy. But her calls to bring American troops home have given her a new following outside the Democratic electorate at a time when no other Democratic candidate has made foreign policy such a prominent part of their campaign.</p>
+<p>Her appeal has even extended beyond the progressive groups that have formed the core of her campaign. Gabbard has attracted a surprising amount of crossover support from some libertarian-minded independents and Republicans - many of whom previously supported Ron Paul four years ago, and who share her opposition to overseas military commitments. They are a small part of her coalition, and they differ sharply with her on domestic policy. But her calls to bring American troops home have given her a new following outside the Democratic electorate at a time when no other Democratic candidate has made foreign policy such a prominent part of their campaign.</p>
 
-<p>Gabbard, a veteran of the Army National Guard who served in the Middle East, has made that position central to her campaign. She has called for an end to the American military presence in Afghanistan and Iraq, opposed intervention in Syria and questioned the legal basis for operations authorized under the broad congressional resolutions passed after September 11. Her criticism has brought her into conflict with Democratic leaders who regard a sustained American military presence as necessary to protect American allies abroad and preserve influence in an increasingly multipolar world.</p>
+<p>Gabbard, a veteran of the Army National Guard who served in the Middle East, has made her military experience central to her antiwar platform. She has called for an end to the American military presence in Afghanistan and Iraq, opposed intervention in Syria, and questioned the legal basis for operations authorized under the broad congressional resolutions passed after September 11. Her criticism has brought her into conflict even with Democratic leaders who regard a sustained American military presence in the Middle East as necessary to protect American allies abroad and preserve the country’s influence in an increasingly multipolar world.</p>
 
-<p>Former Vice President Joseph R. Biden Jr. has emerged as Gabbard's leading rival for the nomination. Biden, who chaired the Senate Foreign Relations Committee and served as vice president during the Obama administration, has taken a more accommodating position toward Gabbard than some of her critics in the party. He has acknowledged that Washington failed to reckon with the consequences of the Iraq War and that the country has maintained military commitments long after their original purposes became difficult to explain. At a campaign appearance in Philadelphia, he said:</p>
+<p>Former Vice President Joseph R. Biden Jr. has emerged as Gabbard's leading rival for the nomination. Biden, who chaired the Senate Foreign Relations Committee and was a key supporter of the Iraq War in the early 2000s, has taken a more accommodating position toward Gabbard than some of her critics in the party, much to the surprise of many of his contemporaries. He’s outright acknowledged, in fact, that Washington failed to reckon with the years of instability brought about by the Iraq War - and has openly claimed that the country has maintained military commitments abroad long after they were needed. At a campaign appearance in Philadelphia, he said:</p>
 
-<blockquote>“Look, Tulsi's right about something important. We have to be honest about what we're asking our young men and women in uniform to do. We can't be sending platoons to every damned country in the world. But there's a difference between being careful about the use of American power and stepping back whenever things get difficult. But we have to know when to get out. We have to be smart about this.”</blockquote>
+<blockquote>‘Look, Tulsi's right about something important. We have to be honest about what we're asking our young men and women in uniform to do. We can't be sending platoons to every damned country in the world. But there's a difference between being careful about the use of American power and stepping back whenever things get difficult. But we have to know when to get out. We have to be smart about this.’</blockquote>
 
-<p>Biden's remarks have allowed him to acknowledge some of the concerns animating Gabbard's campaign while maintaining his belief that the United States has obligations overseas. His aides have resisted suggestions that the two candidates are close on foreign policy, pointing to his support for NATO and his defense of the Obama administration's approach to international crises.</p>
+<p>Biden's remarks have allowed him to acknowledge some of the concerns animating Gabbard's campaign while maintaining his belief that the United States still has obligations overseas - a delicate balancing act for a veteran statesman commonly associated with his party’s most moderate figures. His aides have resisted suggestions that the two candidates are close on foreign policy, pointing to his support for NATO and his defense of the Obama administration's aggressive use of drone strikes in Afghanistan.</p>
 
-<p>Former Secretary of State Hillary Rodham Clinton has been considerably less sympathetic. Clinton supported the 2002 authorization for the Iraq War while in the Senate and has defended the use of American power in circumstances where she believes it can prevent greater instability. She has criticized Gabbard's calls for withdrawal as a dangerous reading of the lessons of Iraq and Afghanistan. At an event in Iowa this spring, Clinton said:</p>
+<p>Former Secretary of State Hillary Rodham Clinton has been considerably less sympathetic. Clinton openly supported the 2002 authorization for the Iraq War while in the Senate - a vote she defends to this day - and has supported the use of American power abroad if she believes it can prevent ‘greater instability down the line.’ She has criticized Gabbard's calls for withdrawal from Afghanistan as a dangerous reading of the lessons of Iraq and Afghanistan. At a fundraising event in Iowa this spring, Clinton said:</p>
 
-<blockquote>“We have learned some very hard lessons from Iraq and Afghanistan. But I do not believe that the answer is to retreat from the world or to suggest that American leadership itself is the source of every problem. There are people who want to see us abandon our responsibilities abroad, who would rather risk allowing a myriad of non-state actors to wreak havoc on the world. I think that would be a serious, serious mistake.”</blockquote>
+<blockquote>‘We have learned some very hard lessons from our military operations in Iraq and Afghanistan. Our efforts to ensure peace and stability abroad are bound to have some drawbacks. But I don’t believe the solution is to retreat from the world or to suggest that American leadership itself is the source of every problem. There are people who want to see us abandon our responsibilities abroad, who would rather risk allowing a myriad of non-state actors and extremist groups to wreak havoc on the world. I think that would be a serious, serious mistake.’</blockquote>
 
-<p>In a television interview last month, Clinton added: “Being president means understanding that there are times when American leadership requires difficult decisions. You cannot design our entire foreign policy by assuming that every skirmish abroad is another Vietnam. There are circumstances in which failing to act carries its own consequences.”</p>
+<p>In a television interview last month, Clinton added: ‘Being president means understanding that there are times when American leadership requires difficult decisions. Every choice you make can lead to destruction - even if you make no choice at all. You cannot design our entire foreign policy by assuming that every skirmish abroad is another Vietnam. There are circumstances in which failing to act carries its own consequences.’</p>
 
-<p>Gabbard's supporters see the dispute as a familiar one. They remember how quickly support for the Iraq War became a liability for Democrats who had voted for the authorization, and how little changed in Washington after the withdrawal of American combat forces. Her campaign has found an audience among voters who believe the country has spent two decades moving troops between conflicts without settling the question of what American forces are meant to accomplish in the first place.</p>
+<p>Gabbard's supporters see the tug-of-war as a familiar intraparty dispute going back decades. They remember how quickly support for the Iraq War became a liability for Democrats who had voted for the authorization, and how little changed in Washington after the withdrawal of American combat forces. Her campaign has found an audience among the growing majority of voters - student and retired, union and business, rural and urban - who believe the country has spent two decades moving troops around between conflicts without being able to answer what they’re meant to accomplish in the first place.</p>
 
-<p>Mink's presidency is an important part of that history. Elected in a major upset in 1972 after a campaign against the Vietnam War, she made the authority to commit American troops one of the first issues of her administration. Her War Powers Act required congressional approval for military operations beyond a limited period, and gave Congress a more direct role in determining when American involvement in a conflict should end. The law was contentious from the beginning. Military officials warned that it would make the United States less able to respond to sudden threats; Mink replied that the country had already seen the consequences of allowing a president to extend a war without a clear mandate.</p>
+<p>Patsy Mink's presidency is an important part of this tension. Elected in a major upset in 1972 after a campaign aimed with laser-like precision against the Vietnam War, she made the authority to commit American troops abroad one of the first issues of her administration. Her bipartisan War Powers Act of 1973 required congressional approval for military operations beyond a limited period of time, and gave Congress a more direct role in determining when American involvement in a conflict should end. The law was contentious and hotly debated from the point of passage. Many longstanding military officials, including former Secretary of Defense Bob McNamara, warned the president that it would make the United States less able to respond to sudden threats; Mink replied that the country had already seen the consequences of allowing a president to extend a war without a clear mandate. It was hard for McNamara to say anything back after that.</p>
 
-<p>Gabbard has promised to revisit the post-September 11 authorizations that have allowed presidents of both parties to conduct military operations across several countries. The endorsement from Mink's daughter gives that proposal a connection to a Democratic president who changed the country's orientation toward global conflict for decades.</p>
+<p>Since announcing her presidential run, Ms. Gabbard has promised to revisit the post-September 11 authorizations that have allowed presidents of both parties to conduct military operations across several countries - arguably in violation of the (now defunct) Mink-era War Powers Resolution. The latest endorsement from Mink's daughter gives her proposal an intimate connection to a Democratic president who changed the country's orientation toward global conflict for decades.</p>
 
-<p>“My mother knew that the people who paid for these decisions were rarely the people making them,” Gwendolyn Mink said. “She was willing to take criticism from her own party because she believed the country needed a president who could say that a war had to end. Tulsi has been willing to take that same position even when it has made her an unpopular figure in Washington.”</p>
+<p> ‘My mother knew that the people who paid for these decisions were rarely the people making them,’ Gwendolyn Mink said. ‘She was willing to take criticism from her own party because she believed the country needed a president who could say that a war had to end. Tulsi has been willing to take that same position even when it has made her an unpopular figure in Washington. I believe my mother would support her campaign; she embodies the very spirit of peace and justice on the world stage.’</p>
 
-<p>Gabbard welcomed the endorsement in a statement. “President Mink understood that a president has to be able to say when a war has gone on long enough. That was a difficult thing to admit in 1972. It is still a difficult thing to admit today.”</p>
+<p>Gabbard welcomed the endorsement in a statement this morning. ‘President Mink understood that a president has to be able to say when a war has gone on long enough. That was a difficult thing to admit in 1972. It is still a difficult thing to admit today. I hope that eight years from now, it won’t be so difficult anymore.’</p>
 
 <h2>The Mink Presidency</h2>
 
-<p>The endorsement has also brought renewed attention to a presidency whose domestic record is sometimes overshadowed by its foreign policy. Mink left office with a much larger federal role in public education, a national childcare program, and a series of civil rights protections that shaped the next generation of Democratic politics. Her administration's most enduring domestic achievement was the Higher Education Opportunity Act of 1974, which established tuition-free attendance at public universities for state residents through a federal and state financing system. States that joined the program received federal support to cover tuition, while public universities were required to meet standards for access and academic quality. Enrollment rose sharply over the following decade, with the largest gains among students from working-class families as well as racial and ethnic minoritie. Today, university enrollment in the United States is the highest in the world; Korea and Greece are distant runner-ups.</p>
+<p>The endorsement has also brought renewed attention to a presidency whose domestic record is sometimes overshadowed by its foreign policy. Mink left office with a much larger federal footprint in public education, a national childcare program, and a series of Civil Rights protections that reshaped the next generation of Democratic politics. Her administration's most enduring domestic achievement was the Higher Education Opportunity Act of 1974, which established tuition-free attendance at public universities for in-state residents through a joint federal and state financing system. States that joined the program received federal support to cover tuition, while public universities were required to meet certain standards for equal access. Enrollment rose sharply over the following decade, with the largest gains among students from working-class households without Bachelor’s Degrees as well as racial and ethnic minorities. Today, university enrollment in the United States is the highest in the world; Korea and Greece are only distant runner-ups.</p>
 
-<p>Education had been the center of Mink's political life long before she entered the White House. As president, she brought the same attention to early childhood education, expanding federal support for Head Start and passing a permanent child tax credit in which both former Vice President Biden and Senator Gabbard are promising to expand today. Her administration also increased funding for special education and bilingual instruction. Her child tax credit program in particular obtained bipartisan support; even many conservatives found something to like about a tax credit that supported child-rearing.</p>
+<p>Education policy had been the center of Mink's political life long before she entered the White House. As president, she brought the same attention to early childhood education, expanding federal support for Head Start and passing a permanent child tax credit in which both former Vice President Biden and Senator Gabbard are promising to expand today. Her administration also increased funding for special education and bilingual instruction. Her child tax credit program in particular obtained bipartisan support, with conservative icon Barry Goldwater famously voting in favor of Mink’s proposal, proclaiming on the Senate floor that it was ‘pro-freedom, pro-small government, and pro-family. What’s not to like?’</p>
 
-<p>Her administration's civil rights program was even more ambitious. Mink expanded federal enforcement against sex discrimination in schools and universities, strengthened protections for women in federally funded employment programs, and pushed agencies to collect data on racial disparities in public services. Her administration's heavy-hitting approach drew some hefty criticisms from university administrators, many of whom objected to federal conditions being attached to education grants. Mink was accustomed to such resistance. As a member of Congress, she had helped write Title IX and had spent years fighting efforts to narrow its reach. In the White House, she had the authority to make its enforcement a priority.</p>
+<p>The administration’s civil rights program was even more ambitious. President Mink expanded federal enforcement against sex discrimination in schools and universities, strengthened protections for women in federally funded employment programs, and pushed federal agencies to collect and analyze data on racial disparities in public services. Her administration's heavy-hitting approach drew some hefty criticisms from university administrators, many of whom objected to federal conditions being attached to their much-needed education grants. Mink was, of course, accustomed to such resistance as a young woman of color. And as a member of Congress, she had helped write the famous Title IX bill and spent most of her presidency fighting efforts by conservatives in both parties to narrow its reach. In the White House, she had the authority to make its enforcement a priority.</p>
 
-<p>There were setbacks. Mink's health care proposal, which would have extended federal coverage to Americans outside the existing Medicare and Medicaid programs, stalled in Congress after disagreements over the specifics of federal financing and the role of private insurers; she passed the more limited catastrophic coverage program championed by Russell Long instead (though Long's plan did precede the eventual passage of universal healthcare under President Obama). Her efforts to increase federal housing assistance failed to gain ground in a country skeptical of another Great Society. The administration also struggled with rising inflation and a slowing economy. Mink's preference for public investment put her at odds with southern congressional Democrats who wanted tighter limits on federal spending.</p>
+<p>There were setbacks, of course. Mink's health care proposal, which would have extended federal coverage to Americans outside the existing Medicare and Medicaid programs, stalled in Congress after disagreements over the specifics of federal financing and the role of private insurers; she passed the more limited catastrophic coverage program championed by Russell Long instead (though Long's plan did precede the passage of a public option under President Ann Richards in 1993 and the eventual passage of universal healthcare under President Obama in 2010). Her efforts to increase federal housing assistance also failed to gain ground in a country skeptical of pursuing another Great Society. The administration especially struggled with rising inflation and a slowing economy - something which marked much of the country during the 1970s. Mink's preference for public investment put her at steep odds with southern congressional Democrats who wanted tighter limits on federal spending and greater guarantees of state autonomy.</p>
 
-<p>More importantly than anything else, Mink's presidency changed the place of women in national politics. Mink was the first woman elected president, and the first Asian American to hold the office. Her election had followed years of organizing by women in the Democratic Party, but her administration gave that movement access to the federal appointments process and the machinery of government. Women entered senior positions across federal departments in record numbers, and federal agencies began reviewing hiring and promotion practices that had long gone unchallenged.</p>
+<p>More importantly than anything else, Mink's presidency changed the place of women in national politics. Mink was the first woman elected president, and the first Asian American to hold the office. Her election had followed years of organizing by women in the Democratic Party, but her administration gave the women’s movement access to the federal appointments process and the powerful machinery of government. Women entered senior positions across federal departments in record numbers throughout the early to mid 1970s, and under Mink’s watch, a litany of federal agencies began reviewing hiring and promotion practices that had long gone unchallenged.</p>
 
-<p>Mink's presidency offered a model of liberal government built around public institutions: universities, schools, childcare centers, and federal agencies. Her domestic program and her opposition to the Vietnam War appealed to different parts of the Democratic coalition, though Mink saw them as parts of the same core responsibilities of government - less guns, more butter.</p>
+<p>Mink's presidency offered a model of liberal government built around public institutions: universities, schools, childcare centers, and federal agencies. Her domestic program and her opposition to the Vietnam War appealed to different parts of the Democratic coalition, though Mink saw them as parts of the same core responsibilities of government - less guns, more butter, for everyone.</p>
 
-<p>Ms. Gabbard will deliver a foreign policy address later this month, with aides saying she plans to discuss possible alterations to the PATRIOT Act and the continuing American presence in the Middle East. Her campaign hopes to persuade Democrats that opposition to the presence of troops in Afghanistan can be translated into the hard work of governing. Mink's presidency gives her a historical example, though the coalition gathering around Gabbard has yet to demonstrate that it can survive the many other questions a presidential campaign will raise.</p>
+<p>Ms. Gabbard will deliver a foreign policy address in Honolulu later this month, with aides saying she plans to discuss possible alterations to the PATRIOT Act and the continuing American presence in the Middle East. Her campaign hopes to persuade Democrats that opposition to the presence of troops in Afghanistan can be translated into the hard work of governing. Mink's presidency gives her a key historical example, though Gabbard has yet to demonstrate that she can survive the many questions a surging presidential campaign will ultimately raise.</p>
 
   <div style="margin-top:20px;text-align:center;">
     <button onclick="goToDemPart2()">Back</button>
@@ -12918,7 +12858,7 @@ const bayhWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -13558,7 +13498,7 @@ const mondaleWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -14197,7 +14137,7 @@ const churchWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -14847,7 +14787,7 @@ const hughesWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -15557,7 +15497,7 @@ const harrisWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -16243,7 +16183,7 @@ const sanfordWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -16924,7 +16864,7 @@ const jacksonWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -17601,7 +17541,7 @@ const millsWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -18264,7 +18204,7 @@ const lindsayWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
@@ -18907,7 +18847,7 @@ const kennedyWinsEnding = `
 <p><b>[Brief silence.]</b></p>
 <p><b>Ehrlichman:</b> They have parts of it. The break-in itself, some financial traces, a few people starting to connect names, but they don’t know for certain what ties it all together in a way that would stand up in a formal proceeding. The problem is Cronkite really got the wheels turning last week.</p>
 <p><b>[11:55 PM]</b></p>
-<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving..</p>
+<p><b>Haldeman:</b> We need to start tightening control over what’s still floating around internally. There are documents, notes, and communications that could all be swept up once the subpoenas start moving.</p>
 <p><b>Nixon:</b> What are you suggesting we do with them?</p>
 <p><b>Haldeman:</b> We identify what’s sensitive, we bring it under control, and we make sure nothing leaves the building unless it absolutely has to. If something cannot be justified on official grounds, then it cannot be allowed to exist.</p>
 <p><b>Ehrlichman:</b> That only works if it’s done before formal discovery begins. After subpoenas are issued, all bets are off.</p>
